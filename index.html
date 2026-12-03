@@ -1,11 +1,590 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pilgrim Preceptors | Constitutions 2026</title><style>
-:root{--purple:#472650;--gold:#b89754;--ink:#26232c;--muted:#756e7b;--line:#e8e3ea}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:165px}body{margin:0;background:#faf9fb;color:var(--ink);font:16px/1.6 system-ui,sans-serif}header{background:var(--purple);color:white;padding:36px 5vw 30px}header small{letter-spacing:.18em;color:#dac696}h1{font-family:Georgia,serif;font-size:clamp(28px,4vw,44px);line-height:1.2;margin:10px 0}header p{color:#e3d8e8;margin:10px 0}.toolbar{position:sticky;top:0;background:white;border-bottom:1px solid var(--line);z-index:5;padding:16px 5vw;display:flex;gap:10px;flex-wrap:wrap;align-items:center}input,select,button,.btn{font:inherit;border:1px solid var(--line);background:white;color:var(--purple);border-radius:8px;padding:10px 13px}input{flex:1;min-width:210px;color:var(--ink)}button,.btn{cursor:pointer;text-decoration:none}button:hover,.btn:hover{background:#f0eaf3}button:focus-visible,a:focus-visible{outline:3px solid var(--gold)}.count{font-size:13px;color:var(--muted)}.layout{display:grid;grid-template-columns:290px minmax(0,850px);gap:38px;max-width:1240px;margin:32px auto;padding:0 24px}aside{position:sticky;top:155px;max-height:calc(100vh - 180px);overflow:auto;align-self:start}aside h2{font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}nav a{display:block;padding:7px 10px;border-left:2px solid transparent;text-decoration:none;color:var(--ink);font-size:14px}nav a:hover{border-color:var(--gold);background:#eee7f1}nav span{color:var(--muted);display:inline-block;width:26px}.intro{border:1px solid var(--line);border-radius:12px;padding:24px;background:white;margin-bottom:25px}.intro h2{margin:0 0 8px;font:27px Georgia,serif}.intro p{color:var(--muted);font-size:14px}.topics{display:flex;flex-wrap:wrap;gap:8px}.topics button{font-size:13px}article{background:white;border:1px solid var(--line);border-radius:12px;margin-bottom:20px;padding:26px 30px;scroll-margin-top:160px}article h2{font:25px/1.3 Georgia,serif;margin:8px 0 20px}article .tag{font-size:11px;color:var(--purple);letter-spacing:.12em;text-transform:uppercase}article .text{white-space:pre-wrap;overflow-wrap:anywhere;font:16px/1.85 Georgia,serif}article footer{border-top:1px solid var(--line);padding-top:15px;margin-top:20px;display:flex;gap:18px;font-size:13px}a{color:var(--purple)}mark{background:#ffe39b;color:#211b14;border-radius:2px}.current{background:#eaa750;outline:2px solid #915e08}.empty{padding:35px;text-align:center}.hide{display:none!important}.foot{padding:30px;text-align:center;color:var(--muted);font-size:12px}details summary{cursor:pointer}@media(max-width:800px){.layout{display:block;padding:0 16px;margin-top:20px}aside{position:static;max-height:270px;margin-bottom:24px;border:1px solid var(--line);border-radius:10px;padding:12px;background:white}article{padding:22px}.toolbar{padding:12px 16px;gap:7px}.toolbar input{flex-basis:100%}header{padding:28px 20px}.count{flex:1}}@media print{header,.toolbar,aside,.intro,article footer,.foot{display:none}.layout{display:block;max-width:none}article{break-inside:avoid;border:0;padding:0}.hide{display:block!important}}
-</style><style>html:not(.unlocked) #site-content{display:none!important}#access-gate{min-height:100vh;display:grid;place-items:center;padding:24px;background:#faf9fb}html.unlocked #access-gate{display:none!important}.access-card{width:min(100%,420px);padding:36px;background:white;border:1px solid #e8e3ea;border-radius:16px;text-align:center}.access-card h1{color:#472650;font-size:30px}.access-card input{width:100%;min-width:0;text-align:center;font-size:24px;letter-spacing:.3em}.access-card button{width:100%;margin-top:14px;background:#472650;color:white}.access-card label{display:block;margin:20px 0 8px}#access-error{color:#a32035;min-height:26px}@media print{html:not(.unlocked) #site-content{display:none!important}}</style><body><section id="access-gate" aria-label="Access code"><form class="access-card" id="access-form"><small>PILGRIM PRECEPTORS</small><h1>Constitutions &amp; Regulations</h1><label for="access-code">Access code</label><input id="access-code" type="password" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" required autocomplete="off" autofocus aria-describedby="access-error"><button type="submit">Enter</button><p id="access-error" role="alert"></p></form></section><div id="site-content"><header><small>THE MASONIC ORDER OF PILGRIM PRECEPTORS</small><h1>Constitutions & Regulations</h1><p>2026 edition · Digital index and full text</p></header><div class="toolbar"><input id="q" type="search" placeholder="Search a word or phrase… e.g. Regional, fees" aria-label="Search the full text"><select id="jump" aria-label="Go to rule"><option value="">Rule…</option></select><button id="prev" title="Previous match">↑</button><button id="next" title="Next match">↓</button><button id="clear">Clear</button><span class="count" id="count" role="status" aria-live="polite"></span></div><div class="layout"><aside><h2>Contents · 46 rules</h2><nav id="toc"></nav></aside><main><section class="intro"><h2>Every rule, in one place.</h2><p>Search the original text or choose a key topic to quickly find the relevant rules.</p><div class="topics" id="topics"></div><p><a href="constitutions-2026.pdf" target="_blank" rel="noopener">Open original PDF ↗</a> · <a href="#" id="download">Download HTML for offline use</a></p><details><summary>Search instructions</summary><p>Enter a word or exact phrase. Only matching rules are shown, with matches highlighted. Use ↑ and ↓ to move between matches. Select Clear to show all rules. Search is case-insensitive.</p></details></section><div id="articles"></div><p id="empty" class="empty hide">No results found. Try another word or phrase.</p></main></div><div class="foot">Source: Constitutions and Regulations 2026 · The original PDF is the reference for wording and formatting.</div></div><script>document.getElementById("access-form").addEventListener("submit",function(e){e.preventDefault();const input=document.getElementById("access-code");if(input.value==="1313"){document.documentElement.classList.add("unlocked");input.value="";document.getElementById("q").focus();}else{document.getElementById("access-error").textContent="Incorrect code. Please try again.";input.value="";input.focus();}});const rules=[{"n": 1, "title": "Title", "page": 2, "text": "1   TITLE\nThe title of the Order shall be\nTHE MASONIC ORDER OF PILGRIM PRECEPTORS"}, {"n": 2, "title": "Sovereign Grand Conclave", "page": 2, "text": "2   SOVEREIGN GRAND CONCLAVE\nThe governing body of the Order is \"The Sovereign Grand Conclave of the\nMasonic Order of Pilgrim Preceptors”.\nMembers of Grand Conclave shall comprise all subscribing:\n1.   Present and past Grand Officers\n2.   Present and past Illustrious Preceptors.\nAny member of the Order may attend meetings of the Sovereign Grand Conclave\nand have the right to vote on any matter before Grand Conclave.\nAll transactions and resolutions of the Sovereign Grand Conclave shall be\nminuted and implemented by the Grand Secretary.\nThe Annual meeting of the Sovereign Grand Conclave shall be held on the last\nSaturday in June of each year at such venue as shall be approved by the Grand\nMaster. A special meeting of Sovereign Grand Conclave may be called at any\ntime at the pleasure of the Grand Master or by authority of the Executive\nCommittee."}, {"n": 3, "title": "Administration", "page": 2, "text": "3   ADMINISTRATION\nExecutive Committee\nThe Executive Committee shall provide the Grand Master with advice and support\non the day to day operation of the Order, finance of and within the Order, Ritual,\nHonours and the Order's Constitutions.\nThe Executive Committee is the senior consultative body to the Grand Master. It\nshall meet whenever summoned by the Grand Master, or any three members of\nthe Executive Committee Meetings may be conducted by post or any other forms\nof communication.\nThe Executive Committee shall consist of the Grand Master, Deputy Grand\nMaster, Assistant Grand Master, Grand Excellent Preceptor, Grand Worthy\nPreceptor, Grand Registrar, President of the Executive Committee, Grand\nSecretary, Grand Marshal, Grand Treasurer and two members, one of whom will\nbe appointed by the Grand Master and one elected by ballot by the members of\nGrand Conclave present at the same meeting.\nThe Deputy Grand Secretary will attend on the Executive Committee to act as\nMinute Secretary.\nAny advice given by the Executive Committee may, in accordance with Grand\nConclave Regulations, need to be considered by a meeting of Grand Conclave,\nbut is always subject to the approval or otherwise of the Grand Master, at his\nunfettered discretion."}, {"n": 4, "title": "Grand Officers", "page": 3, "text": "4(a)   GRAND OFFICERS\nThe Grand Master may appoint, obligate when required and invest some or all the\nfollowing Active Grand Officers at each Annual Meeting of Grand Conclave:\nDeputy Grand Master\nAssistant Grand Masters\nGrand Chancellor\nRegional Governors\nGrand Excellent Preceptor\nGrand Worthy Preceptor\nGrand Registrar\nPresident of the Executive Committee\nGrand Chaplain\nGrand Secretary\nGrand Marshal\nGrand Treasurer\nGrand Sword Bearer\nDeputy Grand Secretary\nDeputy Grand Marshals (up to two)\nDeputy Grand Treasurer\nGrand Banner Bearer\nGrand Organist\nAssistant Grand Marshals\nGrand Keeper of the Portal\nAssistant Grand Secretary\nGrand Stewards\nGrand Guard\nGrand Warden of Regalia\nAppointments to Grand Rank shall be considered by the Honours\nCommittee which shall make recommendations to the Grand Master.\nThe Honours Committee shall consist of the Grand Master, the Deputy Grand Master,\nthe Assistant Grand Master, the Grand Secretary and the Grand Marshal. The\nHonours Committee shall meet at least 3 months before the Annual Meeting of Grand\nConclave, be summoned by the Grand Secretary and chaired by the Deputy Grand\nMaster.\nThe Grand Treasurer shall be nominated, elected and invested at Grand Conclave.\nAll appointments are at the unfettered discretion of the Grand Master\nThe Grand Master may, at his unfettered discretion and at any time, terminate the\nappointment of any Grand Officer or revoke any Past Grand Rank by giving notice\nin writing, addressed to the addressee at his last known postal address, or by\nelectronic communication addressed to the lat known email address, giving the\neffective date of termination.\nThe Grand Master may also appoint to Past Grand Rank or promote to a higher Past\nGrand Rank, at his unfettered discretion, any Past Illustrious Preceptor, except to\nGrand Master and Past Grand Master.\nThe Grand Master may appoint to the Grand Rank of Grand Steward or Past Grand\nKeeper of the Portal, a brother who is not an Illustrious Preceptor if the brother\nconcerned has given meritorious service to either his Conclave or the Order.\n\nThe Grand Master may appoint to the Grand Rank of Grand Steward or Past\nGrand Keeper of the Portal, a brother who is not an Illustrious Preceptor if the\nbrother concerned has given meritorious service to either his Conclave or the\nOrder.\nAny appointment to Past Grand Master Honoris Causa shall only be made in the\nmost exceptional circumstances, in respect of a Brother who has given\noutstanding service to the Order for many years and who is already a Right\nIllustrious Brother.\nThe office of Grand Chancellor is an active office to be appointed at the unfettered\ndiscretion of the Grand Master and shall be limited to five such appointments at\nany one time. Appointments to this office shall only be awarded to such brethren\nwho have given outstanding meritorious service to the Order. There shall be no\nrank of Past Grand Chancellor.\n(b)   Precedence\nThe Grand Officers of the Order shall consist of the following, who shall be\ndesignated and take precedence as follows:-\n1.      The Grand Master                               GM\n2.      Past Grand Masters                             PGM\n3.      Past Grand Master Honoris Causa                PGM(HC)\n4.      Deputy Grand Master                            DepGM\n5.      Past Deputy Grand Master                       PDepGM\n6.      Assistant Grand Master                         AsstGM\n7.      Past Assistant Grand Master                    PAsstGM\n8.      Grand Chancellor                               GChan\n9.      Regional Governor                              RegGov\n10.     Past Regional Governor                         PRegGov\n11.     Grand Excellent Preceptor                      GExP\n12.     Past Grand Excellent Preceptor                 PGExP\n13.     Grand Worthy Preceptor                         GWyP\n14.     Past Grand Worthy Preceptor                    PGWyP\n15.     Grand Registrar                                GReg\n16.     Past Grand Registrar                           PGReg\n17.     President of the Executive Committee           PoExecCom\n18.     Past President of the Executive Committee      PPoExCom\n19.     Grand Chaplain                                 GChap\n20.     Past Grand Chaplain                            PGChap\n21.     Grand Secretary                                GSec\n22.     Past Grand Secretary                           PGSec\n23.     Grand Marshal                                  GMar\n24.     Past Grand Marshal                             PGMar\n25.     Grand Treasurer                                GTreas\n26.     Past Grand Treasurer                           PGTreas\n27.     Grand Sword Bearer                             GSwdB\n28.     Past Grand Sword Bearer                        PGSwdB\n29.     Deputy Grand Secretary                         DepGSec\n30.     Past Deputy Grand Secretary                    PDepGSec\n31.     Deputy Grand Marshal                           DepGMar\n32.     Past Deputy Grand Marshal                      PDepGMar\n33.     Deputy Grand Treasurer                         DepGTreas\n\n34.     Past Deputy Grand Treasurer                       PDepGTreas\n35.     Grand Banner Bearer                               GBB\n36.     Past Grand Banner Bearer                          PGBB\n37.     Grand Organist                                    GOrg\n38.     Past Grand Organist                               PGOrg\n39.     Assistant Grand Marshal                           AsstGMar\n40.     Past Assistant Grand Marshal                      PAsstGMar\n41.     Grand Keeper of the Portal                        GKoP\n42.     Past Grand Keepers of the Portal                  PGKoP\n43.     Assistant Grand Secretary                         AsstGSec\n44.     Past Assistant Grand Secretary                    PAsstGSec\n45.     Grand Steward                                     GStwd\n46.     Past Grand Steward                                PGStwd\n47.     Grand Guard                                       GG\n48.     Past Grand Guard                                  PGG\n49.     Grand Warden of Regalia                           GWoR\n50.     Past Grand Warden of Regalia                      PGWoR\nTwo or more Grand Officers holding or having held identical rank shall as\nbetween themselves rank according to the order in which they were appointed to\nthat rank.\nThe Grand Guard may, by Dispensation of the Grand Master, be other than a\nmember of the Order providing always he is qualified for membership by being a\nPast First Principal of the Holy Royal Arch and a Past Master in the Craft\n(c)   The Present and Past prefixes to be accorded to and used by Brethren are\nas follows:\nThe Grand Master and Past Grand Master                        Most Illustrious (M Ill)\nPresent and Past Deputy Grand Masters, Assistant\nGrand Masters, Grand Chancellors and Regional                 Right Illustrious (R Ill)\nGovernors\nPresent and Past Grand Excellent Preceptors and\nRight Illustrious (R Ill)\nWorthy Grand Preceptors\nPresent and Past Grand Chaplains, Grand Registrars,\nPresident of the Executive Committee, Grand                   Very Illustrious (V Ill)\nSecretaries, Grand Marshals, Grand Treasurer\nAll Other Grand Officers and Present and Past                     Illustrious (Ill)\nIllustrious Preceptors\nGrand Officers who are not Illustrious Preceptors               Eminent (Em)\nAny Grand Officer below the rank of Grand Treasurer who received appointment to Active\nor Past Grand Rank before 31st March 2012 shall continue to be entitled to the distinction\nof Very Illustrious (V Ill )\n(d)    Salutations\nTo be given by showing the sign of the Order\nMost Illustrious Brethren                                       11 x T. o. B.\nPresent and Past Deputy and Assistant Grand Masters             9 x T. o. B.\nRight Illustrious Brethren                                      7 x T. o. B.\nVery Illustrious Brethren                                       5 x T. o. B.\nAll other Grand Officers                                        3 x T. o. B.\nOnly the most senior member present at a meeting is to be saluted."}, {"n": 5, "title": "Tenure of the Grand Master", "page": 6, "text": "5    Although the appointment of Grand Master is for life, he will serve only while\nhis health and capacity permits. The Executive Committee is the sole authority\nto adjudicate on this matter."}, {"n": 6, "title": "Nomination of the Grand Master", "page": 6, "text": "6    The Grand Master is nominated by his predecessor, such nomination being given,\nin writing to the Grand Secretary and may be varied by the Grand Master, at his\npleasure, from time to time. If no nomination is thus made, a nomination will be\nmade by the Executive Committee."}, {"n": 7, "title": "Succession and delegated powers", "page": 6, "text": "7    Subject to any direction of the Grand Master a Deputy Grand Master shall in the\nabsence of the Grand Master possess all the powers and privileges of that office\nother than the power to nominate a Grand Master. Should the Deputy Grand\nMaster be unable to exercise said powers and privileges they shall be exercised\nby the Assistant Grand Master and should the same situation pertain, the most\nsenior member of the Executive Committee."}, {"n": 8, "title": "Account Examiners", "page": 6, "text": "8    Two Account Examiners shall be elected annually at a meeting of the Sovereign\nGrand Conclave."}, {"n": 9, "title": "Holding more than one office", "page": 6, "text": "9    Save at the discretion of the Grand Master a Brother shall not hold more than one\noffice in Grand Conclave at one and the same time."}, {"n": 10, "title": "Secrets of the Chair", "page": 6, "text": "10   The Grand Master shall have, at his sole, absolute and unfettered discretion, the\npower and authority to confer on any Brother the “Secrets of the Chair”, such\nconferral only being given by the Grand Master in person or, with his specific\nauthority on each and every particular occasion, the Deputy Grand Master, the\nAssistant Grand Master or a Regional Governor and then only in the presence of\nat least two other Installed Preceptors."}, {"n": 11, "title": "Dispensations", "page": 6, "text": "11   The Grand Master may grant a dispensation, which shall be in writing, to cover\nany matter that may be for the benefit of the Order as he shall, in his sole, absolute\nand unfettered discretion, think fit other than to vary the basic qualifications for\nadmission into the Order as set out in Para 32 hereof."}, {"n": 12, "title": "Role of Regional Governor", "page": 6, "text": "12   ROLE OF REGIONAL GOVERNOR\nThe Grand Master shall have the power to appoint Regional Governors who will\nhave the duty and responsibility of superintending such Conclaves as the Grand\nMaster shall determine from time to time.\nA Regional Governor shall report to the Grand Master, on an annual basis, on the\noperation of the Conclaves under his charge, make such recommendations as may\nadvance the Order within such Conclaves and advise the Grand Master on the\npotential creation of any new Conclave stemming from one of the Conclaves\nunder his supervision.\n\n\n\n\nA Regional Governor may, at his discretion, at the request of a Conclave under\nhis supervision, issue a Dispensation, in writing permitting such Conclave to meet\nat a different venue and/or on a different date to that authorised in the By-Laws\nof such Conclave, provided always that if the change relates to a change of venue\nit must be no more than 10 miles from the venue stated in the Conclaves By-Laws.\nThe Fee for such Dispensation shall be payable to the Region and at the rate\nshown in Appendix “B”. All other matters requiring a Dispensation shall require\na Grand Master’s Dispensation and application is to be made to the Grand\nSecretary."}, {"n": 13, "title": "Constitution of Regions", "page": 7, "text": "13  The Grand Master has power to constitute a Region in any specified area and to\ncombine, divide or rearrange Regions or direct that a Region shall cease to exist.\nThe Grand Master may direct that an existing Conclave, or Conclaves, shall form\npart of a Region or, as the case may be, cease to form part of a Region."}, {"n": 14, "title": "Appointment and annual report", "page": 7, "text": "14     A Regional Governor shall be appointed by the Grand Master, by Patent. All\nRegional Governors shall be required to forward a report of the state of his\nRegion, with such other general information as is of interest to the Grand Master,\nby 1st June in each year."}, {"n": 15, "title": "Regional powers and precedence", "page": 7, "text": "15     A Regional Governor shall by such Patent be granted powers and jurisdiction, to\nbe exercised within the Region for which he is appointed, similar to those\npossessed by the Grand Master except as in these Constitutions and Regulations\nprovided, but shall not assume such powers and jurisdiction until he has been duly\ninvested and installed, after which he shall, in his Region, take precedence over\nall, save the Grand Master, the Deputy Grand Master and the Assistant Grand\nMaster."}, {"n": 16, "title": "Deputy Regional Governor", "page": 7, "text": "16     To ensure the regular performance of the duties of his office a Regional Governor\nwith ten or more Conclaves may, at his discretion, by Patent, appoint a Deputy to\nexecute all the functions of his office in his name and shall for this purpose, invest\nhim with the requisite powers at pleasure. A Deputy Regional Governor shall, in\nhis Region only, take precedence immediately after the Regional Governor."}, {"n": 17, "title": "Assistant Regional Governor", "page": 7, "text": "17     If in any Region it shall appear to the Grand Master that due to the area of the\nRegion, the means of communication, or other reasons that the Grand Master in\nhis sole, absolute and unfettered discretion shall think fit, renders such a provision\ndesirable, he may authorise the Regional Governor to appoint an Assistant\nRegional Governor. An Assistant Regional Governor shall, in his Region only,\ntake precedence immediately after the Deputy Regional Governor."}, {"n": 18, "title": "Regional Conclave", "page": 7, "text": "18     A Regional Governor shall hold an annual Regional Conclave at which the\nappointment of Regional Officers shall be made, and at which a Regional\nTreasurer and Accounts Examiner shall be elected. He may hold such other\nRegional Conclaves as he may consider necessary. All such meetings shall be\nheld within the Regional boundary unless a Dispensation, in writing, from the\nGrand Master shall have been granted. It may precede a Conclave meeting in the\nRegion for logistical ease."}, {"n": 19, "title": "Regional By-Laws and accounts", "page": 8, "text": "19(i)       A Regional Governor shall cause Regional By-Laws to be adopted for his\napproval and the Regional Secretary shall submit them to the Grand Secretary for\napproval on behalf of the Grand Master.\n(ii)       Regional By-Laws shall specify the fees payable to the General Fund of the\nRegion by Conclaves under its jurisdiction. These must not exceed the amounts\nstated in Appendix B(ii).\n(iii)      An account shall be kept of all monies received and expended by the Region and\nan Audited Statement shall be forwarded annually to the Grand Secretary."}, {"n": 20, "title": "Regional Officers", "page": 8, "text": "20          A Regional Governor is empowered to appoint annually the following Regional\nOfficers for which the Fees of Honour may be charged as provided in Appendix\nB(ii)\n1] Regional Marshal      2] Regional Secretary 3[Regional Treasurer"}, {"n": 21, "title": "Annual Return of appointments", "page": 8, "text": "21          An Annual Return of all Regional appointments must be forwarded to the Grand\nSecretary fourteen days after the date of the annual Region meeting.\n"}, {"n": 22, "title": "Conclaves", "page": 8, "text": "22 (i)       Every regular Conclave shall be warranted by Patent duly signed by the Grand\nMaster and Grand Secretary. The Grand Master shall have, at his sole, absolute,\nunfettered discretion, the right and power to grant a Warrant for a Conclave and\nthe said discretion, the right to suspend or cancel such Warrant with immediate\neffect. Notice of any suspension or cancellation of a Warrant shall be sent by\nfirst class post, to the last known Scribe of the Conclave concerned to the last\nknown address held by the Order.\n\n(ii)    No Warrant for the first Conclave in a country outside the United Kingdom will\nbe granted unless and until the Grand Master has been presented with full\ndocumentary evidence that the regular Royal Arch and Craft authorities within\nthat country are in full amity with Supreme Grand Chapter of England and\nUnited Grand Lodge of England respectively and that they accept the\nestablishment of a Conclave of the Order within their territory.\n\n(iii)      A Conclave cannot meet without a warrant of constitution from the Grand\nMaster, which is to specially entrusted, at his Installation, to the Illustrious\nPreceptor for the time being who is responsible for its safe custody, and who\nshall produce it at every Meeting of the Conclave.\n\n(iv)       Copies of the Form of Petition for a Warrant are obtainable from the Grand\nSecretary and will be completed in duplicate, one copy to be forwarded to the\nGrand Secretary, through the Regional Governor where applicable, for the\ndecision by the Grand Master, and one copy to be retained for reference by the\norganising Petitioners.\nIf the Petition is approved a Ceremony of Consecration of the new Conclave\nwill be held under the direction of the Grand Master.\n\n\n(v)    Petitioners must have received the Degree of Preceptor and must on the date of\nsigning the Petition be subscribing members of the Order. There must be at least\n10 Petitioners for a new Conclave of which at least one shall be an Installed\nIllustrious Preceptor. Potential members of a new Conclave may, with the leave\nof the Grand Master, attend the Consecration providing that they are to be\nadmitted to the Degree of Pilgrim immediately following the Consecration.\nPotential Petitioners may, with the leave of the Grand Master, be admitted to the\nOrder and registered as “unattached” members of the Order for a period of up to\nsix months so that they may sign a Petition. Should the Conclave for which they\nwere admitted not be consecrated within six months from their date of admission\nsuch “unattached” members must join an existing Conclave. Should any member\nof the Order having been admitted as “unattached” fail to become a member of a\nConclave within 6 months he will automatically cease to be a member of the\nOrder.\n(vi)    The Officers of a Conclave shall be invested by the Illustrious Preceptor at the\nMeeting in which he is Installed and shall be:\nThe Illustrious Preceptor\nExcellent Preceptor\nWorthy Preceptor\nChaplain Preceptor\nScribe Preceptor\nMarshal Preceptor\nTreasurer Preceptor (previously elected in accordance with Para 23(viii) of these Regulations)\nDeputy Marshal Preceptor\nOrganist Preceptor (if required and available)\nKeeper of the Portal Preceptor\nSteward Preceptors, of which there may be up to 3\nGuard Preceptor (who may be qualified on the same basis as for the Grand Guard)\n(vii)  Each Conclave shall frame proper By-Laws for its government, but no by-law or\nany alteration thereof shall come into operation until it has been approved by the\nGrand Master. The By-Laws and every amendment thereof must be submitted to\nthe Grand Secretary for the approval of the Grand Master.\n(viii) The by-laws of a Conclave shall state the place and days of regular meetings, and\nshall specify at which regular meeting the election of the Illustrious Preceptor\nand Treasurer shall take place, and that at which the Illustrious Preceptor shall be\ninstalled. The by-laws shall also state the date on which the annual subscription\nbecomes due.\n(ix) Any member of a Conclave who is in arrears with his subscription for six calendar\nmonths or more shall be liable to exclusion from the Conclave, carried by the\nmajority of those present, provided he shall have been duly notified, in writing by\nfirst class post addressed to him at his last known address, of his indebtedness.\nExclusion shall be by resolution of the Conclave carried by a majority of those\npresent. The Summons for the meeting shall contain an item to vote for the\nexclusion of a member due to arrears of subscription in excess of six calendar\nmonths. Immediately prior to the vote the Illustrious Preceptor shall state the\nname of the member concerned.\n\nAny member thus excluded from membership shall cease to be a member of the\nOrder, which must be notified, in writing to the Grand Secretary, who will notify\nother Conclaves where the member has a membership.\nHe can become a member again only by payment of the arrears within 12 months\nof the date of cessation, followed by a regular proposition and ballot according to\nRegulation 32.\n(x)    A copy of the by-laws shall be delivered to the Illustrious Preceptor on his\nInstallation, who by his acceptance thereof, shall be deemed to pledge himself to\nobserve and enforce the same.\n(xi)    The assets of each Conclave are vested in the Illustrious Preceptor, the Excellent\nPreceptor and the Worthy Preceptor for the time being in trust for the members.\nIn the event of a Conclave ceasing to exist the Trustees are duty bound to act in\naccordance with the wishes of the former membership. They shall initially be\nresponsible for identifying and securing all property and assets of the Conclave\nand shall thereafter report their findings to the Grand Master together with a plan\nfor their disposal. The Trustees must thereafter have due regard to any\nobservations of the Grand Master and any disposal of assets and property must\nbe for the benefit of the Order in general."}, {"n": 23, "title": "Regular membership", "page": 10, "text": "23      To remain in regular membership of a Conclave, and, therefore of the Order, each\nmember must remain a subscribing member of a Royal Arch Chapter under, or in\namity with, The Supreme Grand Chapter of England, Supreme Grand Royal Arch\nChapter of Scotland, or Supreme Grand Royal Arch Chapter of Ireland and a\nsubscribing member of a Craft Lodge under, or in amity with, United Grand\nLodge of England, the Grand Lodge of Antient Free and Accepted Masons of\nScotland, or Grand Lodge of Ireland. Any member of the Order not complying\nwith this requirement shall be deemed no longer to be a member of the Order and,\ntherefore of any Conclave."}, {"n": 24, "title": "Election of Conclave Officers", "page": 10, "text": "24(i)    Every Conclave shall annually on the day stated in its by-laws elect an Illustrious\nPreceptor by completing the required Petition form to install an Illustrious\nPreceptor signed by three members of the Conclave, and also shall elect a\nTreasurer and Account Examiner. The nominations for Illustrious Preceptor and\nTreasurer shall be shown on the Summons of the Election meeting, but if seven\ndays before the Election meeting there is only one nomination for each the date\nof these offices at the date of the meeting the Illustrious Preceptor may declare\nthat Brother elected to the respective office. Where there is more than one\nnomination on the Summons for either Office, or where another nomination is\nreceived within seven days of the date of the meeting, then the election shall be\nby secret ballot and be decided by a majority of those present.\n(ii)   No Brother shall continue as Illustrious Preceptor of the same Conclave for more\nthan two years in succession unless by Dispensation from the Grand Master, but\nhe may be again elected after he has been out of office for one year.\n(iii)   No Brother shall serve as Illustrious Preceptor of more than one Conclave at the\nsame time, except by Dispensation from the Grand Master.\n\n(iv)        When a Brother is installed as Illustrious Preceptor for the first time the Installing\nPreceptor shall present to him a certificate confirming receipt of the High Degree\nof Illustrious Preceptor which he shall produce to the Installing Preceptor on each\nsubsequent Installation as Illustrious Preceptor. (This Regulation shall only apply\nto Illustrious Preceptors installed after the meeting of Grand Conclave on 24th\nJune 2017)"}, {"n": 25, "title": "Eligibility of Illustrious Preceptor", "page": 11, "text": "25(i)       A brother shall not be eligible for election to the office of Illustrious Preceptor\nunless he has undertaken the office of Excellent Preceptor or Worthy Preceptor\nof a regular Conclave for a full year unless by dispensation of the Grand Master .\n(ii)       The Installation of the Illustrious Preceptor, shall take place in accordance with\nthe by-laws of the Conclave. Any Illustrious Preceptor not so installed shall be so\nat the next meeting of the Conclave.\n(iii)       In the case of any difficulty arising over the election or installation of an\nIllustrious Preceptor the Grand Master's direction shall be obtained through the\nGrand Secretary."}, {"n": 26, "title": "Installation declaration", "page": 11, "text": "26          Previous to the Installation of an Illustrious Preceptor-Elect, the Presiding Officer\nshall require his assent to the Constitutions and Regulations as prescribed in the\nauthorised ritual."}, {"n": 27, "title": "Meeting dates and venues", "page": 11, "text": "27(i)        A Conclave shall not hold any regular meeting otherwise than on the day and at\nthe place specified in its by-laws unless by written dispensation from the Grand\nMaster, except that in a Region the power of granting a dispensation for this\npurpose is delegated to the Regional Governor. The issue of such a dispensation\nunder this Rule shall be notified to the Grand Secretary.\n(ii)    An emergency meeting of the Conclave, to be held at the regular place of meeting,\nmay be called at any time by order of the Illustrious Preceptor, or in his absence\nthe Excellent Preceptor. The business to be transacted at such emergency meeting\nshall be stated on the summons and no other business shall be transacted."}, {"n": 28, "title": "Minimum attendance", "page": 11, "text": "28          A Conclave may not constitutionally work with less than five members of the\nOrder (including the Keeper of the Portal Preceptor) present."}, {"n": 29, "title": "Conclaves unable to work", "page": 11, "text": "29          A Conclave which is unable to work regularly may nevertheless, at the discretion\nof the Grand Master, be retained on the roll of the Order."}, {"n": 30, "title": "Returns to Grand Secretary", "page": 11, "text": "30          Each Conclave shall render to the Grand Secretary, in the format required from\ntime to time, an Annual return of its members as at 30th June of each year, within\n7 days of that date. On this return shall be recorded the names of all Brethren who\nhave been admitted, joined or ceased to be members since the previous return.\nThe invoice for the Annual Dues, payable to Grand Conclave as shown under\nAppendix B (i), will be issued in July. Failure to submit a correct Annual Return\nto Grand Conclave and to make the appropriate annual payment by 1st October of\neach year may result in the Conclave having its position being considered by the\nExecutive Committee, which shall have the power to recommend suspension of\nthe Warrant of the Conclave concerned, pending resolution of the matter."}, {"n": 31, "title": "Ritual compliance", "page": 12, "text": "31     Every Conclave shall adopt the current rituals promulgated for the use of the\nOrder uniformly. It shall be the duty of the Regional Governors and Illustrious\nPreceptors of Conclaves to ensure compliance with this Regulation. Failure to\ncomply with this particular Regulation may result in the suspension or withdrawal\nof recognition of the Conclave or Region concerned."}, {"n": 32, "title": "Candidates", "page": 12, "text": "32(i) A subscribing Past First Principal of or in a Royal Arch Chapter under the\nSupreme Grand Chapter of England, Supreme Grand Royal Arch Chapter of\nScotland, or Supreme Grand Royal Arch Chapter of Ireland or in amity therewith.\n(ii) A subscribing Past Master of or in a Craft Lodge under the United Grand Lodge\nof England, the Grand Lodge of Antient Free and Accepted Masons of Scotland,\nor Grand Lodge of Ireland or in amity therewith.\nHe shall be proposed and seconded by two subscribing members of the Conclave\non the approved Application Form, and his Royal Arch Certificate shall have\nbeen produced to the Conclave Scribe. A candidate thus proposed must be subject\nto Ballot by members of the Conclave at a regular meeting, with two adverse\nvotes excluding. A candidate so approved by Ballot must be admitted within 12\nmonths of a successful Ballot, thereafter the Ballot must be repeated.\nNo more than 3 Candidates may be received into the Order at any one meeting of\na Conclave, without prior Dispensation from the Grand Master.\nNo candidate who is resident outside the United Kingdom, the Republic of\nIreland or a country in which there is an established Conclave warranted by this\nGrand Conclave shall be admitted, unless he shall meet the membership\nrequirements above and until his application has been approved by the Grand\nMaster and his dispensation for admission has been issued.\nA request for such dispensation is to be made to the Grand Secretary accompanied\nby full details of the application."}, {"n": 33, "title": "Admission and joining fees", "page": 12, "text": "33     The fees payable for admission as a Brother of the Order and for joining or\nrejoining a Conclave shall be such sums as shall from time to time be determined\nby Resolution in Open Conclave after Due Notice on the Summons for the\nrelevant meeting. Provided always that a Brother shall not be admitted a Brother\nof the Order for a sum less than the Registration Fee payable to Grand Conclave."}, {"n": 34, "title": "Constitutions for new members", "page": 12, "text": "34     A copy of these Constitutions and Regulations shall be presented to every Brother\non his admission into the Order together with the By-Laws of the Conclave and\nthe By-Laws of the Region."}, {"n": 35, "title": "Honorary membership", "page": 12, "text": "35     Each Conclave shall have the right to elect a member of the Order to Honorary\nMembership provided that he shall have rendered distinguished service to the\nOrder in general and the Conclave in particular. His name must be Proposed and\nSeconded in open Conclave and appear on the Summons for the following\nmeeting. Election to Honorary Memberships must be by ballot with two black\nballs excluding, or such other number as provided in the Conclave By-Laws."}, {"n": 36, "title": "Promotion for another Conclave", "page": 13, "text": "36       A Conclave may, on behalf of another Conclave, Promote to Preceptor a member\nof another Conclave providing always that:\n(a) A written request to the Scribe has been received from the originating\nConclave\n(b) The Illustrious Preceptor of the Conclave being requested to perform a\nceremony or ceremonies has given his consent.\n(c) A Dispensation has been applied for and granted.\n(d) Details of the Candidate(s) being received must appear on the Summons\nfor the Meeting at which the promotion is planned, including the Name\nand Number of the requesting Conclave.\nAfter promotion it shall be the duty of the Scribe of the Conclave performing the\nCeremony to send confirmation, within 7 days, to the Scribe of the requesting\nConclave that the candidate attended and the ceremony performed.\nIt shall be the duty of the Scribe of the requesting Conclave to report the\npromotion to the Grand Secretary and pay the necessary fee to Grand Conclave.\nFailure to make such report within 28 days will render the promotion invalid."}, {"n": 37, "title": "Complaints, irregularities and appeals", "page": 13, "text": "37 Will be governed by the Constitutions in force for the time being of the United\nGrand Lodge of England which shall be applied mutatis mutandis."}, {"n": 38, "title": "Fees and accounts", "page": 13, "text": "38   The fees payable to Grand Conclave and to Regions shall be those set out in\nAppendix B, except that the amounts specified therein in respect of fees payable\nto Grand Conclave may be reviewed each year by the Executive Committee and\nany amended amounts, if approved by the Grand Master, shall become effective\nfrom 1st August next following. All such Fees payable to Grand Conclave shall\nbe for the General Funds of the Order and shall be paid into the Banking Account\nof Grand Conclave and all cheques drawn on this account shall be signed by any\ntwo of the Grand Treasurer, the Grand Secretary, the Deputy Grand Secretary and\nany other authorised signature as may be approved by the Grand Master."}, {"n": 39, "title": "Annual accounts of the Order", "page": 13, "text": "39       A Statement of Accounts of the Order being for the twelve months up to 31st\nDecember of each year, accompanied by a copy of the Account Examiners’ report\nthereon, shall be considered by the Executive Committee and presented to the\nAnnual Meeting of Grand Conclave for approval."}, {"n": 40, "title": "Regional and Conclave accounts", "page": 13, "text": "40(i)    Each Region shall submit annually to the Grand Secretary one copy of the\nStatement of Accounts of the Region accompanied by a copy of the examiner’s\nreport thereon.\n(ii)   Each Conclave in a Region shall submit three copies of the Statement of Accounts\nof the Conclave accompanied by a copy of the examiner’s report annually, to the\nRegional Secretary, who will forward one copy to the Grand Secretary. A\nConclave not in a Region shall submit a copy of the accounts accompanied by\nthe examiner’s report direct to the Grand Secretary.\n\n\n(iii)   Conclaves attached to Regions overseas will submit annually to the Grand\nSecretary one copy of the Statement of Accounts of the Conclave accompanied\nby a copy of the examiner’s report.\n"}, {"n": 41, "title": "Amendments to the Constitutions", "page": 14, "text": "41  No motion intending to alter, add to, or annul any of these Constitutions and\nRegulations shall be considered unless written notice of the terms thereof shall\nhave been received by the Grand Secretary at least one month before the meeting\nof Sovereign Grand Conclave and have been submitted to the Executive\nCommittee who shall meet to consider as such before the said meeting of the\nSovereign Grand Conclave. No such motion or proposal shall be effective unless\naffirmed by a majority of the members voting at a regular meeting of the\nSovereign Grand Conclave, and if so affirmed, it shall come into force forthwith.\nHowever, in emergency, the Grand Master shall, with the advice and consent of\nthe Executive Committee, have the power to amend, alter, vary or delete any part\nof the Constitutions and Regulations of the Order. Any such action shall be\nreported to the next regular meeting of the Executive Committee and then to a\nmeeting of the Sovereign Grand Conclave for confirmation, or otherwise."}, {"n": 42, "title": "Irregular bodies", "page": 14, "text": "42      A person who has in any way been connected with any Body which is quasi-\nMasonic, imitative of masonry, or regarded by Grand Conclave or the United\nGrand Lodge of England as irregular may not be admitted as a Brother of the\nOrder except by leave of the Grand Master and any brother who subsequently\nbecomes in any way connected with such body shall be bound to disclaim and\nfinally sever such connection, and on failure to do so when called upon by any\nproper Masonic authority shall be liable to suspension or expulsion and shall not\nthereafter resume his place in the Order until he shall have petitioned the Grand\nMaster, made due submission and obtained grace."}, {"n": 43, "title": "Matters not expressly provided for", "page": 14, "text": "43      Subject to any direction of the Grand Master all matters affecting the government\nof the Order and all rights, powers, duties and obligations of the Grand Master,\nthe Executive Committee, Regions, Conclaves and all officers and Brethren of the\nOrder which shall not be expressly or implicitly provided for in these\nConstitutions and Regulations shall be governed by the Constitutions for the time\nbeing in force of the United Grand Lodge of England which shall be applied\nmutatis mutandis."}, {"n": 44, "title": "Directions", "page": 14, "text": "44      For the purposes of these Regulations:-\n(i)   “Direction” includes Dispensation and the same may be general or specific in any\nparticular case or cases.\n(ii)   such Direction may be amended or added to or revoked or renewed or made as\nthe Grand Master may from time to time think fit;\n(iii)   and any such Direction may be in writing or oral and may be communicated as\nthe Grand Master may see fit."}, {"n": 45, "title": "Regalia · Appendix A", "page": 15, "text": "45      REGALIA\nThe Regalia to be worn by members of the Order as specified in Appendix A shall\nbe strictly adhered to.\n\nAPPENDIX A - REGALIA\n(i)     On admission to the Order a Brother shall wear his full Royal Arch Regalia and\nafter receiving the degree of a Pilgrim shall wear the Jewel of the Order\nsuspended from a brown collarette. He shall present himself for promotion to\na Preceptor as a Pilgrim of the Order. After promotion to a Preceptor a Brother\nshall wear:\n• the Purple Sash of the Order with purple tassels at the end and the\nSymbol of the of the Order in gilt coloured braid on the front and at the\nlevel of the heart.\n• his PZ Jewel, Provincial Royal Arch Jewel or Grand Rank Royal Arch\nJewel, but no other part of his Royal Arch regalia.\n• the Jewel of the Order suspended from a white collarette.\n\n(ii)    Illustrious Preceptors and Past Illustrious Preceptors will wear the Jewel of the\nOrder suspended from a purple collarette.\n(iii)   Grand Officers who have served as an Illustrious Preceptor wear a purple\ncollarette while Grand Officers who have not served as an Illustrious Preceptor\nwear a white collarette.\nIn each case a gold miniature emblem* denoting their rank is affixed to both sides\nof the purple or white collarette to which is suspended the Jewel of Order and the\nPurple Sash of the Order with gold coloured braid on each side and gilt tassels at\nthe end with the Symbol of the Order on the left breast and at the level of the\nheart.\nThe following may be worn by the Grand Master, Deputy Grand Master, Assistant Grand\nMaster, Regional Governors, Grand Excellent Preceptor and Grand Worthy Preceptor\nGRAND MASTER\nA robe of purple material, in Royal Arch style with draped sleeves but no white\nfacings, edged in gold braid at least 1cm. in width all round collar, down the front,\nround the hems and round the sleeve cuffs. A gold version of the emblem of the\nOrder embroidered on the left breast side at least 10cm. in height and breadth.\nA chain of office from which is appended a gilt replica of the symbol of the Order.\nDEPUTY GRAND MASTER\nA robe of light blue material, in Royal Arch style with draped sleeves but no white\nfacing, and edged in silver braid at least 1cm. in width all round collar, down the\nfront, round the hems and round the sleeve cuffs. A silver version of the emblem\nof the Order embroidered on the left breast side at least 10cm. in height and\nbreadth.\nA chain of office from which is appended a gilt replica of the symbol of the Order.\n\nASSISTANT GRAND MASTER\nA robe of light blue material, in Royal Arch style with draped sleeves but no white\nfacing. A silver version of the emblem of the Order embroidered on the left breast\nside at least 10cm. in hight and breadth.\nA chain of office from which is appended a gilt replica of the symbol of the Order.\nREGIONAL GOVERNOR\nA purple collarette edged in gold or gilt, of similar size to that of a Provincial\nRoyal Arch Collarette, to which is suspended the Jewel of the Order and the\nPurple Sash of the Order with gilt coloured braid on each side, gold or gilt tassels\nat the end, the symbol of the Order in gilt coloured on the front, at the level of the\nheart, and with the word “REGIONAL” immediately above the Symbol and the\nword “GOVERNOR” immediately below the Symbol.\nGRAND EXCELLENT PRECEPTOR\nA robe of white material, in Royal Arch style with draped sleeves but no white\nfacing. A gold version of the emblem of the Order embroidered on the left breast\nside at least 10cm. in high and breadth.\nGRAND WORTHY PRECEPTOR\nA robe of red material, in Royal Arch style with draped sleeves but no white\nfacing. A gold version of the emblem of the Order embroidered on the left breast\nside at least 10cm. in high and breadth.\n*Details for the miniature emblems for each Grand Rank, size, description and source of\nsupply may be obtained from the Grand Warden of Regalia.\nActive Grand Officers         A purple collar edged with gold braid with the jewel of the\nOrder in gilt 10 cm high\nActive Regional Officers      A purple collar edged with gold braid with the jewel of the\nOrder in silver 10 cm high\nNote: When wearing an Active officers collar the sash of a Grand Officer is not worn.\nPast Grand Master             A purple collar edged with gold braid with three gold\nstripes; a jewel of the Order in gilt 10 cm high\nPast Deputy Grand             A purple collar edged with gold braid with two gold stripes:\nMaster                        a jewel of the Order in gilt 10 cm high\nPast Assistant Grand          A purple collar edged with gold braid with one gold stripe:\nMaster                        a jewel of the Order 10cm in height."}, {"n": 46, "title": "Fees · Appendix B", "page": 17, "text": "46                                          APPENDIX B\nSchedule of Fees and Dues payable to Grand Conclave Regional Conclaves\n\n(i)    Fees to Grand Conclave\nSchedule of Fees and Payments to be made to the funds of the Order and effective\nfrom 1st January 2020.\nThe Fees hereunder set out are payable to the Grand Council and cheques should\nbe made payable to “Pilgrim Preceptors”.\nFor a Warrant of Constitution                                   £75.00\nRegistration of each Founder of a new Conclave                  £ 5.00\nRegistration of each joining or re-joining member               £10.00\nRegistration of a brother on admission.                         £10.00\nGrand Master’s Dispensation                                     £25.00\nRegional Governor’s Dispensation                                £ 5.00\nFee of Honour payable on the first appointment or election\nas a Grand Officer or Past Grand Officer                        £30.00\nFee of Honour on promotion within Grand Rank:\nTo a rank carrying the honorific of Ill.Bro                     £30.00\nTo a rank carrying the honorific of V.Ill.Bro                   £40.00\nTo a rank carrying the honorific of R.Ill.Bro                   £60.00\nIn the case of a promotion to a rank carrying the honorific of V. Ill. Bro. or R. Ill.\nBro. the fee payable shall be the difference between a previous promotion and a\nnew promotion.\nThere being no Fee of Honour for appointment to or promotion within Grand\nRank granted as a “Field Appointment” by the Grand Master.\nThe Grand Master has the right to wave or vary a Fee of Honour at his unfettered\ndiscretion.\nThe Annual Fee payable by every Conclave as at 31st July in each year, in respect\nof every brother who has been a subscribing member during the whole or any part\nof the preceding 12 months\n£8.00\nor such sums as may from time to time be sanctioned by the Executive Committee\nof the Order.\nNo Warrant of Constitution, Registration, Dispensation, Grand appointment or\npromotion, etc., shall be valid until after the appropriate payment has been made.\nALL PAYMENTS MUST BE SENT TO THE GRAND TREASURER\n(ii)   Regional Fees\nAnnual Fee payable by every Conclave to the Region to which it is allocated as\nat 1st July in each year in respect of every brother who has been a subscribing\nmember during the whole or any part of the previous 12 months shall not be more\nthan:\n£2.00\nFee of Honour payable on first appointment to Regional Rank:\n£5.00"}];
-const $=s=>document.querySelector(s),esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));let active=-1;
-$('#toc').innerHTML=rules.map(r=>`<a href="#rule-${r.n}" data-n="${r.n}"><span>${r.n}</span>${esc(r.title)}</a>`).join('');$('#jump').innerHTML+=rules.map(r=>`<option value="${r.n}">${r.n} · ${esc(r.title)}</option>`).join('');
-const topics=[['Administration',3],['Grand Officers',4],['Regional Governor',12],['Regions',13],['Regional Officers',20],['Conclaves',22],['Candidates',32],['Complaints & appeals',37],['Finance',38],['General provisions',41],['Regalia · Appendix A',45],['Fees · Appendix B',46]];$('#topics').innerHTML=topics.map(([t,n])=>`<button data-go="${n}">${t}</button>`).join('');
-function highlight(t,q){if(!q)return esc(t);let result='',start=0,i;const l=t.toLowerCase(),f=q.toLowerCase();while((i=l.indexOf(f,start))>=0){result+=esc(t.slice(start,i))+'<mark>'+esc(t.slice(i,i+q.length))+'</mark>';start=i+q.length}return result+esc(t.slice(start))}
-function render(){const q=$('#q').value.trim();const shown=rules.filter(r=>(r.title+' '+r.text).toLowerCase().includes(q.toLowerCase()));$('#articles').innerHTML=shown.map(r=>`<article id="rule-${r.n}"><div class="tag">Rule ${r.n} · PDF page ${r.page}</div><h2>${highlight(r.title,q)}</h2><div class="text" lang="en">${highlight(r.text,q)}</div><footer><a href="constitutions-2026.pdf#page=${r.page}" target="_blank" rel="noopener">Original · page ${r.page-1} ↗</a><a href="#rule-${r.n}" class="permalink"># Rule ${r.n}</a></footer></article>`).join('');$('#empty').classList.toggle('hide',shown.length>0);document.querySelectorAll('#toc a').forEach(a=>a.classList.toggle('hide',!shown.some(r=>r.n==a.dataset.n)));active=-1;const count=document.querySelectorAll('mark').length;$('#count').textContent=q?`${shown.length} rules · ${count} matches`:'46 rules · Full text';$('#prev').disabled=$('#next').disabled=!count}
-function go(n){$('#q').value='';render();location.hash='rule-'+n;document.getElementById('rule-'+n)?.scrollIntoView({behavior:'smooth'})}$('#jump').onchange=e=>{if(e.target.value)go(e.target.value)};$('#topics').onclick=e=>{if(e.target.dataset.go)go(e.target.dataset.go)};$('#q').oninput=render;$('#clear').onclick=()=>{$('#q').value='';render();$('#q').focus()};function move(d){const m=[...document.querySelectorAll('mark')];if(!m.length)return;m.forEach(x=>x.classList.remove('current'));active=(active+d+m.length)%m.length;m[active].classList.add('current');m[active].scrollIntoView({behavior:'smooth',block:'center'});$('#count').textContent=`${active+1} / ${m.length} matches`}$('#prev').onclick=()=>move(-1);$('#next').onclick=()=>move(1);$('#q').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();move(e.shiftKey?-1:1)}if(e.key==='Escape')$('#clear').click()};$('#download').onclick=e=>{e.preventDefault();const blob=new Blob(['<!doctype html>'+document.documentElement.outerHTML.replace(/class="unlocked"/,'')],{type:'text/html;charset=utf-8'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='Pilgrim_Preceptors_Constitutions_2026.html';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};render();if(location.hash)setTimeout(()=>document.querySelector(location.hash)?.scrollIntoView(),50);
-</script></body></html>
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<title>Pilgrim Preceptors · Region Hellas</title>
+<meta name="description" content="The Masonic Order of Pilgrim Preceptors · Region Hellas — regional calendar, official banners and Secretariat access."/>
+<style>
+:root{--purple:#642078;--deep:#321146;--gold:#c69b36;--gold-l:#e8ca7a;--navy:#14204a;--cream:#fbfaf6;--ink:#28212c;--muted:#66556b;--line:#eadfcb}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);font-family:Georgia,'Times New Roman',serif;color:var(--ink)}
+a{color:var(--purple)}
+header.top{background:linear-gradient(110deg,#31123d,#692879);color:#fff;text-align:center;padding:26px 14px 22px;border-bottom:5px solid var(--gold)}
+header.top .eyebrow{letter-spacing:.15em;font-size:12px;color:var(--gold-l)}
+header.top h1{font-size:clamp(22px,3.2vw,36px);margin:9px 0 4px;letter-spacing:.04em}
+header.top p{margin:5px;color:#e6d3ec}
 
+/* Main menu */
+nav.menu{position:sticky;top:0;z-index:10;background:var(--deep);border-bottom:3px solid var(--gold);box-shadow:0 4px 18px #1a0a2433}
+nav.menu ul{list-style:none;margin:0 auto;padding:0 8px;display:flex;justify-content:center;flex-wrap:wrap;max-width:1060px}
+nav.menu a{display:flex;align-items:center;gap:8px;padding:15px 20px;color:#f1e6f4;text-decoration:none;font:600 14px/1 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;border-bottom:3px solid transparent;margin-bottom:-3px}
+nav.menu a:hover{color:var(--gold-l)}
+nav.menu a[aria-current=page]{color:var(--gold-l);border-bottom-color:var(--gold-l)}
+nav.menu svg{width:16px;height:16px;flex:none}
+@media(max-width:560px){nav.menu a{padding:13px 10px;font-size:11.5px;letter-spacing:.06em;gap:5px}nav.menu svg{display:none}}
+
+main{margin:auto;padding:22px 16px 50px}
+section.view{display:none}
+section.view.active{display:block;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+h2.title{color:var(--deep);text-align:center;font-size:clamp(22px,2.6vw,30px);margin:18px 0 4px;letter-spacing:.03em}
+.rule{display:flex;align-items:center;justify-content:center;gap:12px;margin:8px auto 6px;color:var(--gold)}
+.rule::before,.rule::after{content:"";height:1px;width:80px;background:linear-gradient(90deg,transparent,var(--gold))}
+.rule::after{transform:scaleX(-1)}
+.sub{text-align:center;color:var(--muted);margin:0 0 24px;font:14px system-ui,sans-serif}
+
+/* Invitation */
+details{margin:26px auto;max-width:850px;border:1px solid #ddd0e3;border-radius:7px;padding:13px;background:#fff}
+summary{cursor:pointer;font-weight:bold;color:var(--purple)}
+pre{white-space:pre-wrap;font:14px/1.6 Georgia,serif;overflow-wrap:anywhere}
+
+/* Banners */
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;align-items:stretch}
+figure.banner.featured{max-width:330px;margin:0 auto 28px}
+.featured img{height:400px!important}
+@media(max-width:820px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}figure.banner img{height:230px}.featured img{height:340px!important}}
+figure.banner{margin:0;text-align:center;background:#fff;padding:16px 12px 16px;border:1px solid var(--line);border-radius:10px;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+figure.banner:hover{transform:translateY(-3px);box-shadow:0 10px 26px #32203b22}
+figure.banner button{all:unset;cursor:zoom-in;display:block}
+figure.banner button:focus-visible{outline:2px solid var(--purple);outline-offset:4px}
+figure.banner img{width:100%;height:290px;object-fit:contain}
+figcaption{margin-top:12px;font:700 11px/1.5 system-ui,sans-serif;color:#542164;letter-spacing:.06em}
+figcaption span{display:block;font-weight:400;color:var(--muted);letter-spacing:.04em}
+.lightbox{position:fixed;inset:0;background:#160a1dee;display:none;align-items:center;justify-content:center;z-index:50;padding:20px}
+.lightbox.open{display:flex}
+.lightbox img{max-width:100%;max-height:86vh;object-fit:contain;filter:drop-shadow(0 10px 40px #000a)}
+.lightbox p{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:var(--gold-l);font:600 13px system-ui,sans-serif;letter-spacing:.1em;margin:0}
+.lightbox .x{position:absolute;top:12px;right:16px;background:none;border:1px solid var(--gold);color:#fff;border-radius:50%;width:40px;height:40px;font-size:22px;cursor:pointer}
+
+/* Calendar */
+.feature{background:linear-gradient(135deg,#2a0f37 0%,#4d1a5e 55%,#14204a 100%);color:#f4ecf6;border-radius:14px;padding:30px 26px;border:1px solid var(--gold);box-shadow:0 12px 40px #32114640;position:relative;overflow:hidden}
+.feature::after{content:"";position:absolute;inset:8px;border:1px solid #c69b3655;border-radius:9px;pointer-events:none}
+.feature .kicker{font:600 12px system-ui,sans-serif;letter-spacing:.2em;color:var(--gold-l);text-transform:uppercase}
+.feature h3{margin:8px 0 14px;font-size:clamp(20px,2.6vw,28px);color:#fff}
+.feature p{line-height:1.75;margin:0;font-size:16px;color:#ece0f0}
+.feature .grid{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:start;position:relative;z-index:1}
+@media(max-width:640px){.feature .grid{grid-template-columns:1fr}}
+
+.datetile{width:118px;border-radius:10px;overflow:hidden;background:#fff;color:var(--deep);text-align:center;box-shadow:0 6px 18px #0004;border:1px solid var(--gold);flex:none}
+.datetile .m{background:var(--purple);color:#fff;font:700 12px system-ui,sans-serif;letter-spacing:.18em;padding:7px 0;text-transform:uppercase}
+.datetile .d{font-size:50px;font-weight:700;line-height:1;padding:10px 0 2px}
+.datetile .w{font:600 11px system-ui,sans-serif;letter-spacing:.14em;color:var(--muted);text-transform:uppercase;padding-bottom:4px}
+.datetile .y{font:700 12px system-ui,sans-serif;color:var(--gold);padding-bottom:9px;letter-spacing:.1em}
+
+.years{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;margin-top:34px}
+.year{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 4px 20px #32203b14}
+.year > header{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;background:linear-gradient(90deg,var(--deep),var(--purple));color:#fff;border-bottom:3px solid var(--gold)}
+.year > header h4{margin:0;font-size:26px;letter-spacing:.06em}
+.badge{font:700 10.5px system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:5px 10px;border-radius:20px;border:1px solid var(--gold-l);color:var(--gold-l)}
+.badge.conf{background:var(--gold);color:var(--deep);border-color:var(--gold)}
+.events{list-style:none;margin:0;padding:6px 20px 14px}
+.events li{display:flex;gap:16px;padding:16px 0;border-bottom:1px dashed #e4d7c0;align-items:flex-start}
+.events li:last-child{border-bottom:0}
+.mini{width:62px;flex:none;border:1px solid var(--gold);border-radius:8px;overflow:hidden;text-align:center;background:#fff}
+.mini .m{background:var(--purple);color:#fff;font:700 9.5px system-ui,sans-serif;letter-spacing:.14em;padding:4px 0}
+.mini .d{font-size:26px;font-weight:700;color:var(--deep);padding:4px 0 0;line-height:1.1}
+.mini .w{font:600 9px system-ui,sans-serif;letter-spacing:.1em;color:var(--muted);padding-bottom:5px}
+.events b{display:block;color:var(--deep);font-size:15.5px;margin-bottom:3px}
+.events .org{font:600 11px system-ui,sans-serif;letter-spacing:.08em;color:var(--gold);text-transform:uppercase}
+.events p{margin:5px 0 0;font:13.5px/1.55 system-ui,sans-serif;color:#4e4254}
+.ics{display:inline-block;margin-top:8px;font:600 12px system-ui,sans-serif;color:var(--purple);text-decoration:none;border:1px solid #d9c6e0;border-radius:16px;padding:4px 11px;cursor:pointer;background:#fff}
+.ics:hover{background:#f6eef8}
+.note{margin:28px auto 0;font:13px/1.6 system-ui,sans-serif;color:var(--muted)}
+.note strong{color:var(--deep)}
+
+footer{text-align:center;border-top:2px solid var(--gold);padding:22px;color:#6e5d74;font:12px system-ui,sans-serif}
+footer a{color:#6e5d74}
+
+@media print{header.top,nav.menu,footer,details,.ics{display:none!important}body{background:#fff}main{padding:0}section.view{display:none!important}section.view.active{display:block!important}}
+/* Site navigation and responsive layout */
+:root {
+  --gutter: clamp(14px, 4vw, 32px);
+  --surface: #fffdf9;
+}
+body { font-family: system-ui, sans-serif; }
+h1, h2, h3, h4, .datetile, .mini { font-family: Georgia, serif; }
+header.top {
+  padding-top: calc(clamp(28px, 6vw, 62px) + env(safe-area-inset-top));
+  padding-bottom: clamp(25px, 5vw, 48px);
+}
+header.top .eyebrow { line-height: 1.5; }
+header.top h1 { font-size: clamp(32px, 6vw, 60px); }
+header.top p { line-height: 1.5; }
+nav.menu { padding-inline: env(safe-area-inset-left) env(safe-area-inset-right); }
+nav.menu ul { gap: 4px; padding: 4px 12px; }
+nav.menu a {
+  min-height: 48px;
+  justify-content: center;
+  text-align: center;
+  margin: 0;
+  padding: 8px 14px;
+  font-size: .875rem;
+  line-height: 1.25;
+  letter-spacing: .015em;
+  text-transform: none;
+}
+nav.menu a[aria-current="page"] { background: #ffffff14; border-radius: 6px 6px 0 0; }
+main {
+  padding: clamp(20px, 4vw, 44px) max(var(--gutter), env(safe-area-inset-right))
+    clamp(42px, 7vw, 76px) max(var(--gutter), env(safe-area-inset-left));
+}
+h2.title { font-size: clamp(27px, 4vw, 40px); }
+.sub { font-size: 1rem; line-height: 1.5; }
+:focus-visible { outline: 3px solid #a35db2; outline-offset: 3px; }
+nav.menu :focus-visible, .feature :focus-visible { outline-color: var(--gold-l); }
+.skip-link {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 20;
+  transform: translateY(-160%);
+  padding: 12px;
+  background: white;
+}
+.skip-link:focus { transform: none; }
+.calendar-years { grid-template-columns: repeat(auto-fit, minmax(min(100%, 350px), 1fr)); }
+.feature { padding: clamp(20px, 4vw, 36px); }
+.feature .grid > div { min-width: 0; }
+.events li > div:last-child { min-width: 0; overflow-wrap: anywhere; }
+.events .org { color: #765521; }
+.events b, .events p, .note { font-size: 1rem; }
+.ics {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 6px 14px;
+  font-size: .875rem;
+}
+summary { padding-block: 10px; }
+figcaption { font-size: .875rem; }
+footer { padding-bottom: max(22px, env(safe-area-inset-bottom)); }
+footer a { display: inline-flex; align-items: center; min-height: 44px; margin-inline: 8px; }
+.secretariat-access { margin-top: 26px; }
+.secretariat-access a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 10px 19px;
+  background: var(--gold-l);
+  color: var(--deep);
+  border-radius: 7px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.secretariat-access a:hover { background: #ffe4a3; }
+.portal-actions {
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 225px), 1fr));
+  gap: 14px;
+}
+.portal-actions li {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 18px;
+}
+.portal-actions h3 { margin: 0 0 7px; color: var(--deep); }
+.portal-actions p { margin: 0; line-height: 1.5; color: var(--muted); }
+.calendar-portal { margin-top: 20px; text-align: center; }
+.calendar-portal a { display: inline-flex; align-items: center; min-height: 44px; }
+@media (max-width: 600px) {
+  nav.menu ul { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding-inline: 5px; gap: 2px; }
+  nav.menu a { height: 100%; padding-inline: 2px; font-size: .8125rem; }
+  nav.menu svg { display: none; }
+  nav.menu li:last-child { display: none; }
+  .feature .grid { gap: 16px; }
+  .datetile { width: 94px; }
+  .datetile .d { font-size: 36px; }
+  .year > header { padding: 12px; gap: 8px; }
+  .events { padding-inline: 12px; }
+  .events li { gap: 10px; }
+  .mini { width: 45px; }
+}
+@media (max-width: 350px) {
+  nav.menu ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gallery { grid-template-columns: 1fr; }
+  .events li { display: grid; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+.order-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 5fr);
+  align-items: center;
+  gap: clamp(20px, 4vw, 42px);
+  margin: 20px auto 0;
+  padding: clamp(20px, 5vw, 42px);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.order-journey {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+@media (max-width: 680px) {
+  .order-intro { grid-template-columns: minmax(0, 1fr); }
+  .order-journey { max-width: 420px; justify-self: center; }
+}
+.order-intro p { font-size: 1.0625rem; line-height: 1.7; margin: 0 0 1em; }
+.order-intro .signature { padding-top: 18px; border-top: 1px solid var(--line); margin-bottom: 0; }
+.order-intro .signature span { color: var(--muted); font-size: .9375rem; }
+.order-intro .signature .official-title { display: block; color: var(--purple); font-weight: 700; font-size: .9375rem; }
+.order-intro .order-source { margin: 16px 0 0; font-size: .9375rem; }
+.order-intro .order-source a { display: inline-flex; align-items: center; min-height: 44px; }
+
+
+.order-guide { margin-top: clamp(34px, 6vw, 60px); }
+.order-guide h3 { color: var(--deep); font-size: clamp(24px, 3vw, 32px); margin: 0 0 10px; }
+.order-guide p, .order-guide li { line-height: 1.65; }
+.order-guide .guide-lead { margin: 0 0 22px; }
+.order-stages {
+  list-style: none; padding: 0; margin: 0;
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px;
+}
+.order-stages li {
+  padding: clamp(16px, 3vw, 26px);
+  border: 1px solid var(--gold);
+  border-radius: 10px;
+  background: linear-gradient(142deg, var(--deep), #50215e);
+  color: #fff;
+}
+.order-stages h4, .order-guide-card h4 { font-size: 1.2rem; margin: 0 0 6px; }
+.order-stages .route { color: var(--gold-l); font-size: .875rem; }
+.order-stages p, .order-guide-card p { margin: 7px 0 0; }
+.order-guide-grid {
+  margin-top: 14px; display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px;
+}
+.order-guide-card {
+  background: var(--surface); border: 1px solid var(--line);
+  border-top: 3px solid var(--gold); border-radius: 10px;
+  padding: clamp(16px, 3vw, 25px);
+}
+.order-guide-card h4 { color: var(--deep); }
+.order-guide details { max-width: none; margin: 14px 0; }
+.order-guide details ul { columns: 2; padding-inline-start: 22px; }
+.order-guide details li { break-inside: avoid; }
+.order-guide .sources { color: var(--muted); font-size: .9375rem; }
+@media (max-width: 680px) {
+  .order-stages, .order-guide-grid { grid-template-columns: minmax(0, 1fr); }
+  .order-guide details ul { columns: 1; }
+}
+
+.order-history {
+  margin-top: clamp(30px, 5vw, 52px);
+  padding: clamp(18px, 5vw, 42px);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--gold);
+  border-radius: 12px;
+  scroll-margin-top: 120px;
+}
+.order-history p { margin: 0 0 1em; }
+
+html[lang="el"] [data-copy="en"], html[lang="en"] [data-copy="el"] { display: none !important; }
+.site-language {
+  position: fixed;
+  top: max(7px, env(safe-area-inset-top));
+  right: max(8px, env(safe-area-inset-right));
+  z-index: 45;
+  display: flex;
+  gap: 3px;
+  padding: 3px;
+  background: var(--deep);
+  border: 1px solid var(--gold);
+  border-radius: 9px;
+  box-shadow: 0 3px 12px #0004;
+}
+.site-language button {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-width: 48px;
+  min-height: 44px;
+  padding: 0 6px;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: white;
+  font: 700 .75rem system-ui, sans-serif;
+  cursor: pointer;
+}
+.site-language button[aria-pressed="true"] { background: var(--gold-l); color: var(--deep); }
+.site-language button:focus-visible { outline-color: white; }
+.site-language span { font-size: 1.15rem; }
+header.top { padding-top: calc(62px + env(safe-area-inset-top)); }
+nav.menu { top: calc(63px + env(safe-area-inset-top)); }
+.order-history { scroll-margin-top: calc(185px + env(safe-area-inset-top)); }
+@media print { .site-language { display: none !important; } }
+
+main p:not(.sub, .signature, .order-source, .calendar-portal) {
+  text-align: justify;
+  hyphens: auto;
+  overflow-wrap: anywhere;
+}
+
+.site-credit { margin: 6px auto 0; font-size: .875rem; line-height: 1.6; }
+.site-credit strong { color: var(--purple); }
+</style>
+</head>
+<body>
+<div class="site-language" role="group" aria-label="Γλώσσα / Language">
+  <button type="button" data-language="el" lang="el" aria-label="Ελληνικά" aria-pressed="true"><span aria-hidden="true">🇬🇷</span> EL</button>
+  <button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="false"><span aria-hidden="true">🇬🇧</span> EN</button>
+</div>
+<a class="skip-link" href="#main-content"><span data-copy="el">Μετάβαση στο περιεχόμενο</span><span data-copy="en">Skip to content</span></a>
+<header class="top">
+  <div class="eyebrow">THE MASONIC ORDER OF PILGRIM PRECEPTORS</div>
+  <h1>REGION HELLAS</h1>
+  <p><span data-copy="el">Τέσσερα Conclaves και εγκαίνια της νέας Περιφέρειας</span><span data-copy="en">Four Conclaves and Inauguration of a New Region</span></p>
+</header>
+
+<nav class="menu" aria-label="Κύρια πλοήγηση" data-aria-label-en="Main menu" data-aria-label-el="Κύρια πλοήγηση">
+  <ul>
+    <li><a href="#home" data-view="home"><span data-copy="el">Αρχική</span><span data-copy="en">Home</span></a></li>
+    <li><a href="#banners" data-view="banners"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3v18M5 4h13l-3 4.5 3 4.5H5"/></svg><span data-copy="el">Λάβαρα</span><span data-copy="en">Banners</span></a></li>
+    <li><a href="#calendar" data-view="calendar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg><span data-copy="el">Ημερολόγιο</span><span data-copy="en">Calendar</span></a></li>
+    <li><a href="#secretariat" data-view="secretariat"><span data-copy="el">Γραμματεία</span><span data-copy="en">Secretariat</span></a></li>
+    <li><a href="constitution/index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h10l6 6v10H4z"/><path d="M14 4v6h6M8 14h8M8 17h6"/></svg><span data-copy="el">Κανονισμοί 2026</span><span data-copy="en">Constitutions 2026</span></a></li>
+    <li><a href="Pilgrim_Preceptors_Membership_Application.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg><span data-copy="el">Αίτηση μέλους</span><span data-copy="en">Membership Application</span></a></li>
+    <li><a href="https://pilgrimpreceptors.com/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span data-copy="el">Επίσημος ιστότοπος</span><span data-copy="en">Official Website</span></a></li>
+  </ul>
+</nav>
+
+<main id="main-content" tabindex="-1">
+  <section class="view active" id="view-home" aria-labelledby="h-home">
+    <h2 class="title" id="h-home"><span data-copy="el">Τι διδάσκει το Τάγμα</span><span data-copy="en">What the Order teaches</span></h2>
+    <div class="order-intro">
+      <img class="order-journey" src="assets/story/pilgrim-journey.webp" width="960" height="1200"
+           alt="Τρεις προσκυνητές στηρίζουν ο ένας τον άλλον σε έναν πέτρινο δρόμο, με την Ιερουσαλήμ, μια ρωμαϊκή αψίδα και τους λόφους της Αγγλίας στον ορίζοντα." data-alt-en="Three pilgrims support each other on a stone road, with Jerusalem, a Roman arch and the hills of England on the horizon." data-alt-el="Τρεις προσκυνητές στηρίζουν ο ένας τον άλλον σε έναν πέτρινο δρόμο, με την Ιερουσαλήμ, μια ρωμαϊκή αψίδα και τους λόφους της Αγγλίας στον ορίζοντα.">
+      <div>
+        <p><strong><span data-copy="el">Τι μπορεί να μας διδάξει ένα ταξίδι από την Ιερουσαλήμ ως την Αγγλία;</span><span data-copy="en">What can a journey from Jerusalem to England teach us?</span></strong> <span data-copy="el">Στις τελετές των Pilgrim Preceptors, το πρώτο μέρος του ταξιδιού οδηγεί τον Προσκυνητή στη Ρώμη. Στο δεύτερο, η αφήγηση συνεχίζεται από τη Ρώμη στην Αγγλία. Μέσα από αυτή τη διαδρομή, το Τάγμα αφηγείται πώς, κατά την παράδοσή του, ο Τεκτονισμός έφτασε στην Αγγλία.</span><span data-copy="en">In the ceremonies of the Pilgrim Preceptors, the first part of the journey takes the Pilgrim to Rome. In the second, the story continues from Rome to England. Through this journey the Order tells how, in its tradition, Freemasonry reached England.</span></p>
+        <p><span data-copy="el">Το νόημα της διαδρομής χωρά σε τρεις λέξεις:</span><span data-copy="en">The meaning of the journey can be summed up in three words:</span> <strong><span data-copy="el">Αδελφοσύνη, Ισότητα και Ελευθερία.</span><span data-copy="en">Fraternity, Equality and Liberty.</span></strong> <span data-copy="el">Τι σημαίνουν στην πράξη; Να στεκόμαστε δίπλα στον άλλον, να του αναγνωρίζουμε την ίδια αξία που ζητούμε για εμάς και να σεβόμαστε την ελευθερία του.</span><span data-copy="en">What do they mean in practice? To stand by one another, to recognise in others the same worth we claim for ourselves and to respect their freedom.</span></p>
+        <p class="signature"><span data-copy="el">Με αδελφικούς χαιρετισμούς,</span><span data-copy="en">With fraternal greetings,</span><br><strong><span data-copy="el">Δημήτριος Σκιαδόπουλος</span><span data-copy="en">Dimitrios Skiadopoulos</span></strong><strong class="official-title" lang="en">Past Assistant Grand Marshal, Executive Organiser, Region Hellas</strong></p>
+        <p class="order-source"><a href="https://pilgrimpreceptors.com/"><span data-copy="el">Επίσημος ιστότοπος του Τάγματος στην Αγγλία</span><span data-copy="en">Official website of the Order in England</span></a></p>
+      </div>
+    </div>
+
+    <section class="order-guide" aria-labelledby="order-guide-title">
+      <h3 id="order-guide-title"><span data-copy="el">Το Τεκτονικό Τάγμα των Προσκυνητών Καθηγουμένων</span><span data-copy="en">The Masonic Order of Pilgrim Preceptors</span></h3>
+      <p class="guide-lead"><span data-copy="el">Το Τάγμα δέχεται μέλη διαφορετικών θρησκειών. Η παράδοσή του αφηγείται, μέσα από τεκτονικούς θρύλους, τη διάδοση της Βασιλικής Τέχνης από την Ιερουσαλήμ προς τη Δύση.</span><span data-copy="en">The Order welcomes members of different faiths. Its tradition uses Masonic legends to tell of the spread of the Royal Art from Jerusalem to the West.</span></p>
+      <ol class="order-stages" aria-label="Οι δύο βαθμοί και η εγκατάσταση στην Έδρα" data-aria-label-en="The two degrees and the Installation in the Chair" data-aria-label-el="Οι δύο βαθμοί και η εγκατάσταση στην Έδρα">
+        <li><h4><span data-copy="el">Προσκυνητής · </span>Pilgrim</h4><span class="route"><span data-copy="el">Ιερουσαλήμ · Ρώμη</span><span data-copy="en">Jerusalem · Rome</span></span><p><span data-copy="el">Ο πρώτος βαθμός ακολουθεί τον Προσκυνητή από τα ερείπια του Ναού της Ιερουσαλήμ έως τις κατακόμβες της Ρώμης. Στον θρύλο, ζητά την επιστροφή των ιερών οροθεσίων της Βασιλικής Τέχνης.</span><span data-copy="en">The first degree follows the Pilgrim from the ruins of the Temple in Jerusalem to the catacombs of Rome. In the legend, he seeks the restoration of the sacred landmarks of the Royal Art.</span></p></li>
+        <li><h4><span data-copy="el">Καθηγούμενος · </span>Preceptor</h4><span class="route"><span data-copy="el">Ρώμη · Αγγλία</span><span data-copy="en">Rome · England</span></span><p><span data-copy="el">Ο δεύτερος βαθμός συνδέει το ταξίδι με τον Αυγουστίνο της Καντουαρίας και τη μετάδοση των τεκτονικών αρχών. Η διδασκαλία του αναφέρεται σε επτά συμβολικά γεγονότα και στα Φώτα του Τεκτονισμού.</span><span data-copy="en">The second degree links the journey to Augustine of Canterbury and the transmission of Masonic principles. Its teaching refers to seven symbolic events and to the Lights of Freemasonry.</span></p></li>
+        <li><h4><span data-copy="el">Έκλαμπρος Καθηγούμενος · </span>Illustrious Preceptor</h4><span class="route"><span data-copy="el">Εγκατάσταση στην Έδρα</span><span data-copy="en">Installation in the Chair</span></span><p><span data-copy="el">Κατά την ανάληψη της προεδρίας του Κονκλαβίου αποδίδεται η Τάξη του Ιερού Διδασκάλου. Η τελετή αντλεί από τη βιβλική αφήγηση του Ιησού του Ναυή και της ανάληψης της ηγεσίας.</span><span data-copy="en">The Order of the Holy Teacher is conferred on taking the chair of a Conclave. The ceremony draws on the biblical account of Joshua assuming leadership.</span></p></li>
+      </ol>
+      <div class="order-guide-grid">
+        <article class="order-guide-card">
+          <h4><span data-copy="el">Εισδοχή και ενεργή ιδιότητα</span><span data-copy="en">Admission and continued membership</span></h4>
+          <p><span data-copy="el">Η εισδοχή γίνεται κατόπιν πρόσκλησης. Ο υποψήφιος πρέπει να είναι ενεργό μέλος αναγνωρισμένου Περιστυλίου Βασιλικής Αψίδας και Συμβολικής Στοάς, με την ιδιότητα του Πρώην Πρώτου Άρχοντος ή αντίστοιχου αξιώματος και του Πρώην Σεβασμίου αντίστοιχα. Η ενεργή ιδιότητα και στα δύο σώματα απαιτείται και για την παραμονή στο Τάγμα. Για ορισμένα Κονκλάβια των ΗΠΑ ισχύει ειδική πρόβλεψη για τον βαθμό του Πρώην Σεβασμίου.</span><span data-copy="en">Admission is by invitation. Candidates must be subscribing members of a recognised Royal Arch Chapter and Craft Lodge and hold the rank of Past First Principal (or equivalent) and Past Master respectively. Continued membership requires active membership in both bodies. A special provision for the rank of Past Master applies to certain US Conclaves.</span></p>
+        </article>
+        <article class="order-guide-card">
+          <h4><span data-copy="el">Οργάνωση του Τάγματος</span><span data-copy="en">Organisation of the Order</span></h4>
+          <p><span data-copy="el">Το Κονκλάβιο είναι η τοπική μονάδα του Τάγματος. Τη συνολική διοίκηση ασκούν ο Μεγάλος Διδάσκαλος και οι αξιωματικοί του Μεγάλου Κονκλαβίου.</span><span data-copy="en">The Conclave is the local unit of the Order. The Grand Master and the officers of Grand Conclave oversee the Order as a whole.</span></p>
+        </article>
+      </div>
+      <details>
+        <summary><span data-copy="el">Τα αξιώματα του Κονκλαβίου</span><span data-copy="en">Officers of a Conclave</span></summary>
+        <ul>
+          <li><span data-copy="el">Έκλαμπρος Καθηγούμενος</span><span data-copy="en">Illustrious Preceptor</span></li><li><span data-copy="el">Έξοχος Καθηγούμενος</span><span data-copy="en">Excellent Preceptor</span></li><li><span data-copy="el">Άξιος Καθηγούμενος</span><span data-copy="en">Worthy Preceptor</span></li>
+          <li><span data-copy="el">Ευχέτης Καθηγούμενος</span><span data-copy="en">Chaplain</span></li><li><span data-copy="el">Γραφέας Καθηγούμενος</span><span data-copy="en">Scribe</span></li><li><span data-copy="el">Τελετάρχης Καθηγούμενος</span><span data-copy="en">Marshal</span></li>
+          <li><span data-copy="el">Θησαυροφύλακας Καθηγούμενος</span><span data-copy="en">Treasurer</span></li><li><span data-copy="el">Πρόσθετος Τελετάρχης Καθηγούμενος</span><span data-copy="en">Assistant Marshal</span></li>
+          <li><span data-copy="el">Οργανιστής Καθηγούμενος</span><span data-copy="en">Organist</span></li><li><span data-copy="el">Φύλακας της Πύλης</span><span data-copy="en">Gatekeeper</span></li>
+          <li><span data-copy="el">Επιμελητής Καθηγούμενος (έως τρεις)</span><span data-copy="en">Steward (up to three)</span></li><li><span data-copy="el">Φρουρός Καθηγούμενος</span><span data-copy="en">Guard</span></li>
+        </ul>
+      </details>
+      <details>
+        <summary><span data-copy="el">Τα διάσημα και το κόσμημα</span><span data-copy="en">Regalia and jewel</span></summary>
+        <p><span data-copy="el">Ο υποψήφιος προσέρχεται με τα διάσημα της Βασιλικής Αψίδας της δικαιοδοσίας του. Ο Προσκυνητής φέρει το τριγωνικό κόσμημα σε καφέ περιλαίμιο. Ο Καθηγούμενος φέρει πορφυρή ταινία με το έμβλημα, το αντίστοιχο κόσμημα πέτου της Βασιλικής Αψίδας και το κόσμημα του Τάγματος σε λευκό περιλαίμιο. Οι Έκλαμπροι και οι Πρώην Έκλαμπροι Καθηγούμενοι φέρουν το κόσμημα σε πορφυρό περιλαίμιο.</span><span data-copy="en">The candidate wears the Royal Arch regalia of his jurisdiction. The Pilgrim wears the triangular jewel on a brown collar. The Preceptor wears a purple sash bearing the emblem, the appropriate Royal Arch lapel jewel and the jewel of the Order on a white collar. Illustrious Preceptors and Past Illustrious Preceptors wear the jewel on a purple collar.</span></p>
+      </details>
+      <p class="sources"><span data-copy="el">Πηγές: K. B. Jackson,</span><span data-copy="en">Sources: K. B. Jackson,</span> <cite>Beyond the Craft</cite> (2016), <cite>Constitutions and Regulations</cite> <span data-copy="el">(2016), τα τυπικά του Τάγματος και η</span><span data-copy="en">(2016), the rituals of the Order and the</span> <a href="https://pilgrimpreceptors.com/history.php"><span data-copy="el">επίσημη ιστορία του Μεγάλου Κονκλαβίου</span><span data-copy="en">official history of Grand Conclave</span></a>.</p>
+      <section class="order-history" id="order-history" aria-labelledby="order-history-title">
+        <h3 id="order-history-title"><span data-copy="el">Η ιστορία του Τάγματος</span><span data-copy="en">History of the Order</span></h3>
+        <p><span data-copy="el">Οι ρίζες του τυπικού του Τεκτονικού Τάγματος των Προσκυνητών Καθηγουμένων ανάγονται στη δεκαετία του 1870. Η επίσημη συγκρότηση του Τάγματος τοποθετείται στο</span><span data-copy="en">The ritual of the Masonic Order of Pilgrim Preceptors has roots in the 1870s. The Order was formally constituted in</span> <strong>1984</strong><span data-copy="el">. Στον πυρήνα των τελετών του βρίσκεται η παράδοση για τη διάδοση του Τεκτονισμού από την Ιερουσαλήμ έως την Αγγλία. Ο βαθμός του Προσκυνητή αφηγείται το πρώτο σκέλος της πορείας, από την Ιερουσαλήμ στη Ρώμη, ενώ ο βαθμός του Καθηγουμένου συνεχίζει την αφήγηση από τη Ρώμη στην Αγγλία.</span><span data-copy="en">. At the heart of its ceremonies is the tradition of Freemasonry’s passage from Jerusalem to England. The Pilgrim degree tells the first part of that story, from Jerusalem to Rome, while the Preceptor degree continues it from Rome to England.</span></p>
+        <p><span data-copy="el">Η παλαιότερη αφήγηση των απαρχών μάς μεταφέρει σε ένα βροχερό Σαββατοκύριακο στο Μάντσεστερ. Τρεις ηθοποιοί, μέλη του Τεκτονισμού, είχαν μείνει εκεί όταν η παράσταση στην οποία έπαιζαν διακόπηκε αιφνιδίως. Αξιοποιώντας υλικό από τεκτονικές βιβλιοθήκες της βόρειας Αγγλίας, συνέταξαν ένα πρώτο χειρόγραφο. Η νεότερη μελέτη τοποθετεί το έργο των ηθοποιών στις αρχές του 20ού αιώνα και εντοπίζει πίσω του ένα παλαιότερο τυπικό ιρλανδικής προέλευσης.</span><span data-copy="en">The earlier account of the Order’s origins takes us to a rainy weekend in Manchester. Three actors, all Freemasons, were stranded there when their play came to an abrupt end. Drawing on material found in Masonic libraries in northern England, they wrote an initial manuscript. The revised study dates the actors’ work to the early twentieth century and traces it to an older ritual of Irish origin.</span></p>
+        <p><span data-copy="el">Το χειρόγραφο πέρασε από τον <strong>Albert Le Fre</strong> (1870–1969), του οποίου το πραγματικό όνομα ήταν James Albert De Voy, στον γιο του Eric και κατόπιν στον John Edward Nowell Walker. Το 1984, επί Howard Stokes, άρχισε η ανασυγκρότηση του Τάγματος. Ύστερα από επεξεργασία του τυπικού, οι δύο τελετές τελέστηκαν για πρώτη φορά πλήρως τον Μάρτιο του 1986.</span><span data-copy="en">The manuscript passed from <strong>Albert Le Fre</strong> (1870–1969), whose real name was James Albert De Voy, to his son Eric and then to John Edward Nowell Walker. Under Howard Stokes, the Order began to be reorganised in 1984. After revision of the ritual, both ceremonies were worked in full for the first time in March 1986.</span></p>
+        <p><span data-copy="el">Το 1998 καθιερώθηκε στο Λονδίνο το Κονκλάβιο του Αγίου Αυγουστίνου. Με τα χρόνια, το Τάγμα επεκτάθηκε πέρα από τη Βρετανία. Το Κονκλάβιο Mayflower καθιερώθηκε για τις Ηνωμένες Πολιτείες το 2010 και το Κονκλάβιο Athenaeum στην Αθήνα το 2019.</span><span data-copy="en">The Saint Augustine Conclave was consecrated in London in 1998. Over the years the Order expanded beyond Britain. Mayflower Conclave was consecrated for the United States in 2010, and Athenaeum Conclave in Athens in 2019.</span></p>
+       </section>
+    </section>
+  </section>
+
+  <!-- BANNERS -->
+  <section class="view" id="view-banners" aria-labelledby="h-ban">
+    <h2 class="title" id="h-ban"><span data-copy="el">Επίσημα λάβαρα</span><span data-copy="en">Official Banners</span></h2>
+    <div class="rule">✦</div>
+    <p class="sub"><span data-copy="el">Η Περιφέρεια και τα τέσσερα νέα Conclaves</span><span data-copy="en">The Region and its four new Conclaves</span></p>
+    <figure class="banner featured"><button data-full="assets/banners/region-hellas.webp"><img src="assets/banners/region-hellas.webp" alt="Λάβαρο του Region Hellas" data-alt-en="Banner of Region Hellas" data-alt-el="Λάβαρο του Region Hellas" loading="lazy"/></button><figcaption>REGION HELLAS<span>The Masonic Order of Pilgrim Preceptors</span></figcaption></figure>
+    <div class="gallery">
+      <figure class="banner"><button data-full="assets/banners/athens-dionysius-the-areopagite.webp"><img src="assets/banners/athens-dionysius-the-areopagite.webp" alt="Λάβαρο του Dionysius the Areopagite Conclave, Αθήνα" data-alt-en="Banner of Dionysius the Areopagite Conclave, Athens" data-alt-el="Λάβαρο του Dionysius the Areopagite Conclave, Αθήνα" loading="lazy"/></button><figcaption>DIONYSIUS THE AREOPAGITE CONCLAVE<span><span data-copy="el">Αθήνα</span><span data-copy="en">Athens</span></span></figcaption></figure>
+      <figure class="banner"><button data-full="assets/banners/piraeus-pilgrims-haven.webp"><img src="assets/banners/piraeus-pilgrims-haven.webp" alt="Λάβαρο του Pilgrim’s Haven Conclave, Πειραιάς" data-alt-en="Banner of Pilgrim’s Haven Conclave, Piraeus" data-alt-el="Λάβαρο του Pilgrim’s Haven Conclave, Πειραιάς" loading="lazy"/></button><figcaption>PILGRIM’S HAVEN CONCLAVE<span><span data-copy="el">Πειραιάς</span><span data-copy="en">Piraeus</span></span></figcaption></figure>
+      <figure class="banner"><button data-full="assets/banners/corfu-jason-and-sosipater.webp"><img src="assets/banners/corfu-jason-and-sosipater.webp" alt="Λάβαρο του Jason and Sosipater Conclave, Κέρκυρα" data-alt-en="Banner of Jason and Sosipater Conclave, Corfu" data-alt-el="Λάβαρο του Jason and Sosipater Conclave, Κέρκυρα" loading="lazy"/></button><figcaption>JASON AND SOSIPATER CONCLAVE<span><span data-copy="el">Κέρκυρα</span><span data-copy="en">Corfu</span></span></figcaption></figure>
+      <figure class="banner"><button data-full="assets/banners/thessaloniki-via-egnatia.webp"><img src="assets/banners/thessaloniki-via-egnatia.webp" alt="Λάβαρο του Via Egnatia Conclave, Θεσσαλονίκη" data-alt-en="Banner of Via Egnatia Conclave, Thessaloniki" data-alt-el="Λάβαρο του Via Egnatia Conclave, Θεσσαλονίκη" loading="lazy"/></button><figcaption>VIA EGNATIA CONCLAVE<span><span data-copy="el">Θεσσαλονίκη</span><span data-copy="en">Thessaloniki</span></span></figcaption></figure>
+    </div>
+  </section>
+
+  <!-- CALENDAR -->
+  <section class="view" id="view-calendar" aria-labelledby="h-cal">
+    <h2 class="title" id="h-cal"><span data-copy="el">Ημερολόγιο</span><span data-copy="en">Calendar</span></h2>
+    <div class="rule">✦</div>
+    <p class="sub"><span data-copy="el">Annual Regional Conclave · Κοινό τεκτονικό διήμερο</span><span data-copy="en">Annual Regional Conclave · Joint Masonic Weekend</span></p>
+
+    <article class="feature">
+      <div class="grid">
+        <div class="datetile" aria-hidden="true"><div class="m"><span data-copy="el">Φεβρουάριος</span><span data-copy="en">February</span></div><div class="d">26</div><div class="w"><span data-copy="el">Παρασκευή</span><span data-copy="en">Friday</span></div><div class="y">2027</div></div>
+        <div>
+          <div class="kicker"><span data-copy="el">Παρασκευή, 26 Φεβρουαρίου 2027</span><span data-copy="en">Friday, 26 February 2027</span></div>
+          <h3>The Masonic Order of Pilgrim Preceptors</h3>
+          <p><span data-copy="el">Θα τελεστεί το Consecration των τεσσάρων νέων Conclaves και θα εγκαινιαστεί επίσημα η νέα Περιφέρεια του Τεκτονικού Τάγματος των Προσκυνητών Καθηγουμένων στην Ελλάδα. Ο Αδελφός Αριστείδης Σάμιος, Past Grand Registrar και Designated Regional Governor, θα αναλάβει το αξίωμα του Regional Governor. Από το τεκτονικό έτος 2026–2027 κάθε Conclave θα συνεδριάζει δύο φορές τον χρόνο. Το Annual Regional Conclave εντάσσεται στο κοινό τεκτονικό διήμερο με το Provincial Grand Court του Order of Athelstan στην Ελλάδα, που συνεδριάζει το τελευταίο Σάββατο του Φεβρουαρίου (28 Φεβρουαρίου 2026 και 27 Φεβρουαρίου 2027). Το 2027 η συνάντηση των Pilgrim Preceptors θα γίνει την Παρασκευή 26 Φεβρουαρίου και το Provincial Grand Court του Athelstan θα ακολουθήσει το Σάββατο 27 Φεβρουαρίου.</span><span data-copy="en">The Consecration of the four new Conclaves and the official Inauguration of the new Region of The Masonic Order of Pilgrim Preceptors in Greece will take place. Bro. Aristidis Samios, Past Grand Registrar and Designated Regional Governor, will assume the office of Regional Governor. From the Masonic year 2026–2027, each Conclave will meet twice annually. The Annual Regional Conclave will form part of a joint Masonic Weekend with the Provincial Grand Court of The Masonic Order of Athelstan in Greece, on the last Saturday of February (28 February 2026 and 27 February 2027). In 2027 the Pilgrim Preceptors meeting will take place on Friday 26 February, followed by the Athelstan Provincial Grand Court on Saturday 27 February.</span></p>
+        </div>
+      </div>
+    </article>
+
+    <div class="years calendar-years">
+      <div class="year">
+        <header><h4>2027</h4><span class="badge conf"><span data-copy="el">Επιβεβαιωμένο</span><span data-copy="en">Confirmed</span></span></header>
+        <ul class="events">
+          <li><div class="mini"><div class="m"><span data-copy="el">ΦΕΒ</span><span data-copy="en">FEB</span></div><div class="d">25</div><div class="w"><span data-copy="el">ΠΕΜ</span><span data-copy="en">THU</span></div></div><div><span class="org"><span data-copy="el">Φιλοξενία</span><span data-copy="en">Hospitality</span></span><b><span data-copy="el">Άφιξη Αδελφών</span><span data-copy="en">Arrival of Brethren</span></b><p><span data-copy="el">Δωρεάν διαμονή για τους Αδελφούς που έρχονται από άλλες περιοχές (Πέμπτη 25 και Παρασκευή 26 Φεβρουαρίου).</span><span data-copy="en">Complimentary accommodation for Brethren travelling from outside the host area (Thursday 25 and Friday 26 February).</span></p></div></li>
+          <li><div class="mini"><div class="m"><span data-copy="el">ΦΕΒ</span><span data-copy="en">FEB</span></div><div class="d">26</div><div class="w"><span data-copy="el">ΠΑΡ</span><span data-copy="en">FRI</span></div></div><div><span class="org">Pilgrim Preceptors</span><b><span data-copy="el">Consecration των τεσσάρων Conclaves και εγκαίνια του Region Hellas</span><span data-copy="en">Consecration of the Four Conclaves &amp; Inauguration of Region Hellas</span></b><p><span data-copy="el">Annual Regional Conclave · Εγκατάσταση του Regional Governor.</span><span data-copy="en">Annual Regional Conclave · Installation of the Regional Governor.</span></p><a class="ics" data-ics="2027-02-26|Pilgrim Preceptors · Consecration of Four Conclaves & Inauguration of Region Hellas"><span data-copy="el">＋ Προσθήκη στο ημερολόγιο</span><span data-copy="en">＋ Add to calendar</span></a></div></li>
+          <li><div class="mini"><div class="m"><span data-copy="el">ΦΕΒ</span><span data-copy="en">FEB</span></div><div class="d">27</div><div class="w"><span data-copy="el">ΣΑΒ</span><span data-copy="en">SAT</span></div></div><div><span class="org">Order of Athelstan</span><b><span data-copy="el">Provincial Grand Court · Περιφέρεια Ελλάδος</span><span data-copy="en">Provincial Grand Court · Province of Greece</span></b><p><span data-copy="el">Αφιέρωση του νέου Provincial Banner και Consecration του όγδοου Court της Περιφέρειας. Η Περιφέρεια προσφέρει γεύμα.</span><span data-copy="en">Dedication of the new Provincial Banner and Consecration of the eighth Court of the Province. Luncheon offered by the Province.</span></p><a class="ics" data-ics="2027-02-27|Order of Athelstan · Provincial Grand Court, Province of Greece"><span data-copy="el">＋ Προσθήκη στο ημερολόγιο</span><span data-copy="en">＋ Add to calendar</span></a></div></li>
+        </ul>
+      </div>
+      <div class="year">
+        <header><h4>2028</h4><span class="badge"><span data-copy="el">Προσωρινό</span><span data-copy="en">Provisional</span></span></header>
+        <ul class="events">
+          <li><div class="mini"><div class="m"><span data-copy="el">ΦΕΒ</span><span data-copy="en">FEB</span></div><div class="d">25</div><div class="w"><span data-copy="el">ΠΑΡ</span><span data-copy="en">FRI</span></div></div><div><span class="org">Pilgrim Preceptors</span><b>Annual Regional Conclave · Region Hellas</b><p><span data-copy="el">Δεύτερο Annual Regional Conclave, την Παρασκευή του κοινού τεκτονικού διημέρου.</span><span data-copy="en">Second Annual Regional Conclave, held on the Friday of the joint Masonic Weekend.</span></p><a class="ics" data-ics="2028-02-25|Pilgrim Preceptors · Annual Regional Conclave, Region Hellas (provisional)"><span data-copy="el">＋ Προσθήκη στο ημερολόγιο</span><span data-copy="en">＋ Add to calendar</span></a></div></li>
+          <li><div class="mini"><div class="m"><span data-copy="el">ΦΕΒ</span><span data-copy="en">FEB</span></div><div class="d">26</div><div class="w"><span data-copy="el">ΣΑΒ</span><span data-copy="en">SAT</span></div></div><div><span class="org">Order of Athelstan</span><b><span data-copy="el">Provincial Grand Court · Περιφέρεια Ελλάδος</span><span data-copy="en">Provincial Grand Court · Province of Greece</span></b><p><span data-copy="el">Το τελευταίο Σάββατο του Φεβρουαρίου, στο πλαίσιο του κοινού τεκτονικού διημέρου.</span><span data-copy="en">Last Saturday of February, as part of the joint Masonic Weekend.</span></p><a class="ics" data-ics="2028-02-26|Order of Athelstan · Provincial Grand Court, Province of Greece (provisional)"><span data-copy="el">＋ Προσθήκη στο ημερολόγιο</span><span data-copy="en">＋ Add to calendar</span></a></div></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="note"><span data-copy="el">Κάθε Conclave συνεδριάζει</span><span data-copy="en">Each Conclave meets</span> <strong><span data-copy="el">δύο φορές τον χρόνο</span><span data-copy="en">twice annually</span></strong> <span data-copy="el">από το τεκτονικό έτος 2026–2027. Το Annual Regional Conclave πραγματοποιείται το</span><span data-copy="en">from the Masonic year 2026–2027. The Annual Regional Conclave is held on the</span> <strong><span data-copy="el">τελευταίο Σαββατοκύριακο του Φεβρουαρίου</span><span data-copy="en">last weekend of February</span></strong> <span data-copy="el">μαζί με το Provincial Grand Court του Order of Athelstan. Οι ημερομηνίες του 2028 ακολουθούν το ίδιο πρόγραμμα και τελούν υπό επίσημη επιβεβαίωση. Το αναλυτικό πρόγραμμα θα γνωστοποιηθεί εγκαίρως.</span><span data-copy="en">together with the Provincial Grand Court of The Masonic Order of Athelstan. 2028 dates follow this pattern and are subject to official confirmation. The detailed programme will be communicated in due course.</span></p>
+    <p class="calendar-portal"><a href="#secretariat"><span data-copy="el">Πρόσβαση στη Γραμματεία για προσκλήσεις και απαντήσεις</span><span data-copy="en">Open Secretariat access for invitations and responses</span></a></p>
+  </section>
+
+  <section class="view secretariat" id="view-secretariat" aria-labelledby="h-secretariat">
+    <h2 class="title" id="h-secretariat"><span data-copy="el">Γραμματεία Region Hellas</span><span data-copy="en">Region Hellas Secretariat</span></h2>
+    <div class="rule" aria-hidden="true">✦</div>
+    <p class="sub"><span data-copy="el">Ιδιωτικός χώρος για εξουσιοδοτημένους χρήστες</span><span data-copy="en">Private portal for authorised users</span></p>
+    <article class="feature">
+      <h3><span data-copy="el">Σύνδεση στη Γραμματεία</span><span data-copy="en">Sign in to the Secretariat</span></h3>
+      <p><span data-copy="el">Συνδέσου με τον εξουσιοδοτημένο λογαριασμό σου στο ChatGPT για πρόσβαση στα αρχεία της Περιφέρειας και τις εργασίες της Γραμματείας.</span><span data-copy="en">Use your authorised ChatGPT account to access the region’s records and manage Secretariat work.</span></p>
+      <div class="secretariat-access">
+        <a href="https://pilgrim-preceptors-hellas-secretariat.dskiad.chatgpt.site/"><span data-copy="el">Είσοδος στη Γραμματεία</span><span data-copy="en">Open the Secretariat portal</span></a>
+      </div>
+    </article>
+    <ul class="portal-actions">
+      <li><h3><span data-copy="el">Μέλη και Conclaves</span><span data-copy="en">Members and Conclaves</span></h3><p><span data-copy="el">Διαχείριση μητρώου μελών και αρχείων των Conclaves.</span><span data-copy="en">Manage regional membership and Conclave records.</span></p></li>
+      <li><h3><span data-copy="el">Προσκλήσεις και απαντήσεις</span><span data-copy="en">Invitations and responses</span></h3><p><span data-copy="el">Διαχείριση προσκλήσεων, απαντήσεων και συμμετοχών.</span><span data-copy="en">Manage invitations, track replies and review attendance.</span></p></li>
+      <li><h3><span data-copy="el">Αρχεία Γραμματείας</span><span data-copy="en">Secretariat records</span></h3><p><span data-copy="el">Πρόσβαση στα διοικητικά αρχεία και έγγραφα της Περιφέρειας.</span><span data-copy="en">Access the region’s administrative records and documents.</span></p></li>
+    </ul>
+  </section>
+</main>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Προβολή λαβάρου" data-aria-label-en="Banner preview" data-aria-label-el="Προβολή λαβάρου"><button class="x" aria-label="Κλείσιμο" data-aria-label-en="Close" data-aria-label-el="Κλείσιμο">×</button><img alt=""/><p></p></div>
+
+<footer>Pilgrim Preceptors · Region Hellas · <a href="#secretariat"><span data-copy="el">Γραμματεία</span><span data-copy="en">Secretariat</span></a> · <a href="https://pilgrimpreceptors.com/" target="_blank" rel="noopener">pilgrimpreceptors.com</a>
+  <p class="site-credit">
+    <span data-copy="el">Η ιστοσελίδα δημιουργήθηκε από τον <strong>Δημήτριο Σκιαδόπουλο</strong> για την υποστήριξη της οργάνωσης και της δημιουργίας του REGION HELLAS.</span>
+    <span data-copy="en">This website was created by <strong>Dimitrios Skiadopoulos</strong> to support the organisation and establishment of REGION HELLAS.</span>
+  </p>
+</footer>
+
+<script>
+function choose(lang) {
+  document.documentElement.lang = lang;
+  try { localStorage.setItem('region-hellas-language', lang); } catch {}
+  document.querySelectorAll('[data-language]').forEach(button => {
+    button.setAttribute('aria-pressed', String(button.dataset.language === lang));
+  });
+  for (const attr of ['alt', 'aria-label']) {
+    document.querySelectorAll('[data-' + attr + '-' + lang + ']').forEach(element => {
+      element.setAttribute(attr, element.getAttribute('data-' + attr + '-' + lang));
+    });
+  }
+  document.title = lang === 'el' ? 'Τεκτονικό Τάγμα των Προσκυνητών Καθηγουμένων · Region Hellas' : 'Pilgrim Preceptors · Region Hellas';
+
+}
+let preferredLanguage;
+try { preferredLanguage = localStorage.getItem('region-hellas-language'); } catch {}
+choose(preferredLanguage === 'en' ? 'en' : 'el');
+document.querySelectorAll('[data-language]').forEach(button => {
+  button.addEventListener('click', () => choose(button.dataset.language));
+});
+
+// Simple hash router
+const views=['home','banners','calendar','secretariat'];
+function route(){
+  const hash = location.hash.slice(1);
+  const v = hash === 'invitation' ? 'secretariat' : views.includes(hash) ? hash : 'home';
+  views.forEach(n=>document.getElementById('view-'+n).classList.toggle('active',n===v));
+  document.querySelectorAll('nav.menu a[data-view]').forEach(a=>{if(a.dataset.view===v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+}
+addEventListener('hashchange', () => {
+  if (location.hash === '#main-content') return;
+  route();
+  document.querySelector('nav.menu').scrollIntoView({ behavior: 'instant' });
+  const heading = document.querySelector('.view.active h2');
+  heading.tabIndex = -1;
+  heading.focus({ preventScroll: true });
+});
+document.querySelector('.skip-link').addEventListener('click', event => {
+  event.preventDefault();
+  document.getElementById('main-content').focus();
+});
+document.querySelectorAll('.ics').forEach(link => {
+  link.href = '#calendar';
+  link.addEventListener('click', event => event.preventDefault());
+});
+route();
+
+// Banner lightbox
+const lb=document.getElementById('lightbox'),lbImg=lb.querySelector('img'),lbCap=lb.querySelector('p');
+let bannerOpener;
+document.querySelectorAll('figure.banner button').forEach(b=>b.addEventListener('click',()=>{
+  bannerOpener = b;
+  lbImg.src=b.dataset.full;lbImg.alt=b.querySelector('img').alt;
+  lbCap.textContent=b.parentElement.querySelector('figcaption').firstChild.textContent;
+  lb.classList.add('open');lb.querySelector('.x').focus();
+}));
+function closeLb() {
+  if (!lb.classList.contains('open')) return;
+  lb.classList.remove('open');
+  bannerOpener.focus();
+}
+lb.addEventListener('click',e=>{if(e.target!==lbImg)closeLb()});
+addEventListener('keydown', event => {
+  if (!lb.classList.contains('open')) return;
+  if (event.key === 'Escape') closeLb();
+  if (event.key === 'Tab') event.preventDefault();
+});
+
+// Add-to-calendar (.ics, all-day events)
+document.querySelectorAll('.ics').forEach(a=>a.addEventListener('click',()=>{
+  const [date, englishTitle] = a.dataset.ics.split('|');
+  const greek = document.documentElement.lang === 'el';
+  const greekTitle = a.parentElement.querySelector('b [data-copy="el"]')?.textContent
+    ?? a.parentElement.querySelector('b').textContent;
+  const title = greek ? a.parentElement.querySelector('.org').textContent + ' · ' + greekTitle : englishTitle;
+  const escapedTitle = title.replaceAll('\\', '\\\\').replaceAll(',', '\\,').replaceAll(';', '\\;');
+  const d=date.replace(/-/g,''),n=new Date(date+'T00:00:00Z');n.setUTCDate(n.getUTCDate()+1);
+  const e=n.toISOString().slice(0,10).replace(/-/g,'');
+  const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Pilgrim Preceptors Region Hellas//EN','BEGIN:VEVENT',
+    'UID:'+d+'-'+Math.random().toString(36).slice(2)+'@region-hellas','DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').split('.')[0]+'Z',
+    'DTSTART;VALUE=DATE:'+d,'DTEND;VALUE=DATE:'+e,'SUMMARY:'+escapedTitle,'LOCATION:'+(greek?'Ελλάδα':'Greece'),'URL:https://pilgrimpreceptors.com/','END:VEVENT','END:VCALENDAR'].join('\r\n');
+  const url=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));
+  const t=document.createElement('a');t.href=url;t.download='pilgrim-preceptors-'+date+'.ics';document.body.appendChild(t);t.click();t.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+}));
+</script>
+</body>
+</html>
