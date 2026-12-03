@@ -6,6 +6,7 @@
 <title>Pilgrim Preceptors | Hellas Secretariat</title>
 <meta name="description" content="Secretariat of the Masonic Order of Pilgrim Preceptors in Greece: constitutions, membership applications and documents.">
 <link rel="icon" href="emblem.jpg">
+<script>try{if(sessionStorage.getItem("pp-unlocked")==="1")document.documentElement.classList.add("unlocked")}catch(e){}</script>
 <style>
 :root{--purple:#472650;--purple-2:#5d3468;--gold:#b89754;--ink:#26232c;--muted:#756e7b;--line:#e8e3ea;--bg:#faf9fb;--card:#fff}
 *{box-sizing:border-box}
@@ -35,9 +36,32 @@ section+section{margin-top:40px}
 .list span{color:var(--muted)}
 footer{border-top:1px solid var(--line);padding:24px 16px;color:var(--muted);font-size:14px;text-align:center}
 @media (max-width:560px){.brand{flex-direction:column;align-items:flex-start;gap:14px}.brand img{width:84px}}
+html:not(.unlocked) #site{display:none}
+html.unlocked #gate{display:none}
+#gate{min-height:100vh;display:grid;place-items:center;padding:24px 16px;background:var(--bg)}
+.gate-card{width:min(100%,400px);padding:32px;background:#fff;border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:14px;text-align:center}
+.gate-card img{width:90px;height:auto}
+.gate-card small{display:block;letter-spacing:.14em;color:var(--muted);font-size:12px;margin-top:12px}
+.gate-card h1{margin:4px 0 0;font-family:Georgia,serif;color:var(--purple);font-size:28px}
+.gate-card label{display:block;margin:20px 0 8px}
+.gate-card input{width:100%;padding:10px;font-size:24px;letter-spacing:.3em;text-align:center;border:1px solid var(--line);border-radius:10px}
+.gate-card button{width:100%;margin-top:14px;padding:12px;font:inherit;font-weight:600;color:#fff;background:var(--purple);border:0;border-radius:10px;cursor:pointer}
+#gate-error{color:#a32035;min-height:26px;margin:10px 0 0}
 </style>
 </head>
 <body>
+<section id="gate" aria-label="Access code">
+  <form class="gate-card" id="gate-form">
+    <img src="emblem.jpg" alt="">
+    <small>THE MASONIC ORDER OF PILGRIM PRECEPTORS</small>
+    <h1>Hellas Secretariat</h1>
+    <label for="gate-code">Access code</label>
+    <input id="gate-code" type="password" inputmode="numeric" maxlength="4" required autocomplete="off" autofocus aria-describedby="gate-error">
+    <button type="submit">Enter</button>
+    <p id="gate-error" role="alert"></p>
+  </form>
+</section>
+<div id="site">
 <header>
   <div class="wrap brand">
     <img src="emblem.jpg" alt="Emblem of the Masonic Order of Pilgrim Preceptors">
@@ -88,5 +112,9 @@ footer{border-top:1px solid var(--line);padding:24px 16px;color:var(--muted);fon
   The Masonic Order of Pilgrim Preceptors · Hellas Secretariat<br>
   Powered by Dimitrios Skiadopoulos for the Formation of Province Oct 2026
 </footer>
+</div>
+<script>
+document.getElementById("gate-form").addEventListener("submit",function(e){e.preventDefault();var i=document.getElementById("gate-code");if(i.value==="1313"){document.documentElement.classList.add("unlocked");try{sessionStorage.setItem("pp-unlocked","1")}catch(_){}}else{document.getElementById("gate-error").textContent="Incorrect code. Please try again.";i.focus()}i.value=""});
+</script>
 </body>
 </html>
